@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dev server + Chrome"
+            , "type": "chrome"
+            , "request": "launch"
+            , "url": "http://localhost:4321"
+            , "webRoot": "${workspaceFolder}"
+            , "preLaunchTask": "vite: dev"
+            , "postDebugTask": "vite: stop"
+        }
+        , {
+            "name": "Dev server + Edge"
+            , "type": "msedge"
+            , "request": "launch"
+            , "url": "http://localhost:4321"
+            , "webRoot": "${workspaceFolder}"
+            , "preLaunchTask": "vite: dev"
+            , "postDebugTask": "vite: stop"
+        }
+        , {
+            "name": "Attach to Chrome (9222)"
+            , "type": "chrome"
+            , "request": "attach"
+            , "port": 9222
+            , "webRoot": "${workspaceFolder}"
+        }
+    ]
+}

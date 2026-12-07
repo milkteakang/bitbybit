@@ -1,0 +1,46 @@
+{
+    "name": "bitbybit",
+    "version": "0.1.0",
+    "description": "Bootstrap-style component classes built on Tailwind CSS v4",
+    "license": "MIT",
+    "type": "module",
+    "style": "dist/bitbybit.css",
+    "files": [
+        "dist",
+        "src"
+    ],
+    "exports": {
+        ".": "./dist/bitbybit.css",
+        "./min": "./dist/bitbybit.min.css",
+        "./tailwind": "./src/bitbybit.css",
+        "./theme": "./src/theme.css",
+        "./icons": "./dist/bitbybit-icons.css",
+        "./icons-min": "./dist/bitbybit-icons.min.css"
+    },
+    "scripts": {
+        "dev": "vite",
+        "gen": "bash scripts/gen.sh",
+        "build:lib": "rm -rf dist && npm run gen && npm run gen:icons && tailwindcss -i src/bitbybit.css -o dist/bitbybit.css && tailwindcss -i src/bitbybit.css -o dist/bitbybit.min.css --minify && tailwindcss -i src/icons.css -o dist/bitbybit-icons.min.css --minify && cp src/icons.css dist/bitbybit-icons.css",
+        "build:site": "vite build",
+        "build": "npm run build:lib && npm run build:site",
+        "preview": "vite preview",
+        "prepack": "npm run build:lib",
+        "gen:icons": "node scripts/gen-icons.mjs"
+    },
+    "peerDependencies": {
+        "tailwindcss": "^4"
+    },
+    "devDependencies": {
+        "@tailwindcss/cli": "^4.3.5",
+        "@tailwindcss/vite": "^4.3.5",
+        "heroicons": "^2.2.0",
+        "pretendard-gov": "^1.3.9",
+        "tailwindcss": "^4.3.5",
+        "vite": "^8.4.1"
+    },
+    "peerDependenciesMeta": {
+        "tailwindcss": {
+            "optional": true
+        }
+    }
+}

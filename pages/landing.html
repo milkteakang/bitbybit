@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing · bitbybit</title>
+    <script type="module" src="/site/main.js"></script>
+</head>
+<body>
+    <header class="navbar sticky top-0 z-30">
+        <a class="navbar-brand" href="/">Acme</a>
+        <nav class="navbar-nav">
+            <a class="nav-link" href="#features">Features</a>
+            <a class="nav-link" href="#pricing">Pricing</a>
+            <a class="nav-link" href="#faq">FAQ</a>
+        </nav>
+        <div class="ml-auto flex items-center gap-2">
+            <a class="btn btn-ghost" href="/pages/auth.html">Log in</a>
+            <a class="btn btn-primary" href="/pages/auth.html">Get started</a>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-b from-primary-50 to-white">
+        <div class="mx-auto max-w-4xl px-6 py-24 text-center">
+            <span class="badge badge-primary">v0.1 출시</span>
+            <h1 class="mt-5 text-5xl font-bold tracking-tight">더 빠르게 만들고, 더 예쁘게 배포하세요</h1>
+            <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-600">클래스 몇 개로 일관된 UI를 완성하는 컴포넌트 키트.</p>
+            <div class="mt-8 flex justify-center gap-3">
+                <a class="btn btn-primary btn-lg" href="/pages/auth.html">무료로 시작</a>
+                <a class="btn btn-outline-primary btn-lg" href="/pages/components.html">컴포넌트 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="mx-auto max-w-6xl px-6 py-20">
+        <h2 class="text-center text-3xl font-bold">핵심 기능</h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <div class="card card-hover"><div class="card-body">
+                <span class="avatar bg-primary-100">⚡</span>
+                <h3 class="card-title mt-4">빠른 개발</h3>
+                <p class="card-text">버튼·폼·테이블 등 자주 쓰는 컴포넌트를 클래스로 바로 사용.</p>
+            </div></div>
+            <div class="card card-hover"><div class="card-body">
+                <span class="avatar bg-success-100">🎨</span>
+                <h3 class="card-title mt-4">테마 커스터마이징</h3>
+                <p class="card-text"><code>--color-primary-*</code> 변수만 바꾸면 전체 색이 바뀝니다.</p>
+            </div></div>
+            <div class="card card-hover"><div class="card-body">
+                <span class="avatar bg-warning-100">🧩</span>
+                <h3 class="card-title mt-4">Tailwind 호환</h3>
+                <p class="card-text">컴포넌트 위에 유틸리티 클래스를 그대로 덧씌울 수 있습니다.</p>
+            </div></div>
+        </div>
+    </section>
+
+    <section id="pricing" class="bg-slate-50 py-20">
+        <div class="mx-auto max-w-5xl px-6">
+            <h2 class="text-center text-3xl font-bold">요금제</h2>
+            <div class="mt-10 grid gap-6 md:grid-cols-3">
+                <div class="card"><div class="card-body">
+                    <h3 class="card-title">Free</h3>
+                    <p class="mt-2 text-3xl font-bold">₩0</p>
+                    <ul class="mt-4 space-y-2 text-sm text-slate-600"><li>✓ 기본 컴포넌트</li><li>✓ 커뮤니티 지원</li></ul>
+                    <button class="btn btn-outline-primary btn-block mt-6">선택</button>
+                </div></div>
+                <div class="card border-primary-500 ring-2 ring-primary-500/30"><div class="card-body">
+                    <div class="flex items-center justify-between"><h3 class="card-title">Pro</h3><span class="badge badge-primary">인기</span></div>
+                    <p class="mt-2 text-3xl font-bold">₩19,000<span class="text-sm font-normal text-slate-500">/월</span></p>
+                    <ul class="mt-4 space-y-2 text-sm text-slate-600"><li>✓ 모든 컴포넌트</li><li>✓ 템플릿</li><li>✓ 이메일 지원</li></ul>
+                    <button class="btn btn-primary btn-block mt-6">선택</button>
+                </div></div>
+                <div class="card"><div class="card-body">
+                    <h3 class="card-title">Team</h3>
+                    <p class="mt-2 text-3xl font-bold">₩49,000<span class="text-sm font-normal text-slate-500">/월</span></p>
+                    <ul class="mt-4 space-y-2 text-sm text-slate-600"><li>✓ Pro 전체</li><li>✓ 5명 좌석</li><li>✓ 우선 지원</li></ul>
+                    <button class="btn btn-outline-primary btn-block mt-6">선택</button>
+                </div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="mx-auto max-w-3xl px-6 py-20">
+        <h2 class="text-center text-3xl font-bold">자주 묻는 질문</h2>
+        <div class="accordion mt-8">
+            <details class="accordion-item" open><summary>Tailwind가 꼭 필요한가요?</summary><div class="accordion-body">컴파일된 <code>dist/bitbybit.css</code>만 써도 됩니다.</div></details>
+            <details class="accordion-item"><summary>색상은 어떻게 바꾸나요?</summary><div class="accordion-body"><code>@theme</code>에서 <code>--color-primary-*</code>를 재정의하세요.</div></details>
+            <details class="accordion-item"><summary>JS가 포함되나요?</summary><div class="accordion-body">아니요. dialog·details 같은 네이티브 요소를 사용합니다.</div></details>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-200 py-8 text-center text-sm text-slate-500">© 2026 Acme. Built with bitbybit.</footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auth · bitbybit</title>
+    <script type="module" src="/site/main.js"></script>
+</head>
+<body class="bg-slate-50">
+    <main class="mx-auto grid min-h-screen max-w-5xl items-center gap-8 px-6 py-12 md:grid-cols-2">
+        <!-- Login -->
+        <form class="card" onsubmit="return false">
+            <div class="card-body space-y-4">
+                <div>
+                    <h1 class="card-title text-2xl">로그인</h1>
+                    <p class="card-text">계정으로 로그인하세요.</p>
+                </div>
+                <div><label class="label" for="le">이메일</label><input id="le" type="email" class="input" placeholder="you@example.com" /></div>
+                <div><label class="label" for="lp">비밀번호</label><input id="lp" type="password" class="input is-invalid" value="123" /><p class="field-error">8자 이상 입력하세요.</p></div>
+                <div class="flex items-center justify-between">
+                    <label class="check-label"><input type="checkbox" class="check" /> 로그인 유지</label>
+                    <a class="btn btn-link p-0" href="#">비밀번호 찾기</a>
+                </div>
+                <button class="btn btn-primary btn-block">로그인</button>
+                <div class="divider"></div>
+                <button type="button" class="btn btn-outline-primary btn-block">SSO로 계속</button>
+            </div>
+        </form>
+
+        <!-- Sign up -->
+        <form class="card" onsubmit="return false">
+            <div class="card-body space-y-4">
+                <div>
+                    <h2 class="card-title text-2xl">회원가입</h2>
+                    <p class="card-text">1분이면 충분합니다.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div><label class="label" for="s1">성</label><input id="s1" class="input" /></div>
+                    <div><label class="label" for="s2">이름</label><input id="s2" class="input" /></div>
+                </div>
+                <div><label class="label" for="s3">이메일</label><input id="s3" type="email" class="input is-valid" value="kim@acme.io" /></div>
+                <div><label class="label" for="s4">국가</label><select id="s4" class="select"><option>대한민국</option><option>일본</option><option>미국</option></select></div>
+                <div>
+                    <p class="label">플랜</p>
+                    <div class="flex gap-5">
+                        <label class="check-label"><input type="radio" name="plan" class="radio" checked /> Free</label>
+                        <label class="check-label"><input type="radio" name="plan" class="radio" /> Pro</label>
+                    </div>
+                </div>
+                <label class="check-label"><input type="checkbox" class="switch" /> 마케팅 수신 동의</label>
+                <label class="check-label"><input type="checkbox" class="check" /> 이용약관에 동의합니다</label>
+                <button class="btn btn-success btn-block">가입하기</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

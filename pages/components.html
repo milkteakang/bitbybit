@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Components · bitbybit</title>
+    <script type="module" src="/site/main.js"></script>
+</head>
+<body class="bg-slate-50">
+    <header class="navbar sticky top-0 z-30">
+        <a class="navbar-brand" href="/">bit<span class="text-primary-600">by</span>bit</a>
+        <nav class="navbar-nav">
+            <a class="nav-link" href="/">Home</a>
+            <a class="nav-link active" href="/pages/components.html">Components</a>
+            <a class="nav-link" href="/pages/landing.html">Landing</a>
+            <a class="nav-link" href="/pages/dashboard.html">Dashboard</a>
+            <a class="nav-link" href="/pages/auth.html">Auth</a>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-5xl space-y-14 px-6 py-12">
+        <h1 class="text-3xl font-bold">Components</h1>
+
+        <!-- Icon -->
+        <section id="icon" class="space-y-4">
+            <h2 class="text-xl font-semibold">Icon (Heroicons)</h2>
+            <div class="flex flex-wrap items-center gap-4 text-2xl">
+                <i class="icon i-home"></i><i class="icon i-user"></i><i class="icon i-cog-6-tooth"></i>
+                <i class="icon i-s-heart text-danger-600"></i><i class="icon i-s-star text-warning-500"></i>
+                <i class="icon i-bell icon-lg text-primary-600"></i>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button class="btn btn-primary"><i class="icon i-plus"></i>Add</button>
+                <button class="btn btn-outline-danger"><i class="icon i-trash"></i>Delete</button>
+                <button class="btn btn-ghost btn-icon" aria-label="Search"><i class="icon i-magnifying-glass"></i></button>
+            </div>
+        </section>
+
+        <!-- Button -->
+        <section id="button" class="space-y-4">
+            <h2 class="text-xl font-semibold">Button</h2>
+            <div class="flex flex-wrap gap-2">
+                <button class="btn btn-primary">Primary</button>
+                <button class="btn btn-secondary">Secondary</button>
+                <button class="btn btn-success">Success</button>
+                <button class="btn btn-danger">Danger</button>
+                <button class="btn btn-warning">Warning</button>
+                <button class="btn btn-info">Info</button>
+                <button class="btn btn-ghost">Ghost</button>
+                <button class="btn btn-link">Link</button>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button class="btn btn-outline-primary">Outline</button>
+                <button class="btn btn-outline-danger">Outline</button>
+                <button class="btn btn-soft-primary">Soft</button>
+                <button class="btn btn-soft-success">Soft</button>
+                <button class="btn btn-primary" disabled>Disabled</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <button class="btn btn-primary btn-sm">Small</button>
+                <button class="btn btn-primary">Default</button>
+                <button class="btn btn-primary btn-lg">Large</button>
+                <button class="btn btn-primary"><span class="spinner size-4 border-white/40 border-t-white"></span>Loading</button>
+            </div>
+            <button class="btn btn-primary btn-block">Block</button>
+            <h3 class="pt-2 text-sm font-semibold text-ink-48">한글 텍스트</h3>
+            <div class="flex flex-wrap gap-2">
+                <button class="btn btn-primary">확인</button>
+                <button class="btn btn-secondary">취소</button>
+                <button class="btn btn-success">저장</button>
+                <button class="btn btn-danger">삭제</button>
+                <button class="btn btn-warning">경고</button>
+                <button class="btn btn-info">안내</button>
+                <button class="btn btn-outline-primary">더보기</button>
+                <button class="btn btn-soft-primary">다운로드</button>
+                <button class="btn btn-ghost">닫기</button>
+                <button class="btn btn-link">자세히 보기</button>
+            </div>
+            <h3 class="pt-2 text-sm font-semibold text-ink-48">아이콘 + 텍스트</h3>
+            <div class="flex flex-wrap gap-2">
+                <button class="btn btn-primary"><i class="icon i-plus"></i>추가</button>
+                <button class="btn btn-success"><i class="icon i-check"></i>저장</button>
+                <button class="btn btn-danger"><i class="icon i-trash"></i>삭제</button>
+                <button class="btn btn-outline-primary"><i class="icon i-arrow-down-tray"></i>다운로드</button>
+                <button class="btn btn-soft-primary"><i class="icon i-pencil-square"></i>수정</button>
+                <button class="btn btn-ghost"><i class="icon i-arrow-left"></i>이전</button>
+                <button class="btn btn-primary">다음<i class="icon i-arrow-right"></i></button>
+            </div>
+            <h3 class="pt-2 text-sm font-semibold text-ink-48">아이콘 전용</h3>
+            <div class="flex flex-wrap items-center gap-2">
+                <button class="btn btn-primary btn-icon" aria-label="추가"><i class="icon i-plus"></i></button>
+                <button class="btn btn-secondary btn-icon" aria-label="설정"><i class="icon i-cog-6-tooth"></i></button>
+                <button class="btn btn-danger btn-icon" aria-label="삭제"><i class="icon i-trash"></i></button>
+                <button class="btn btn-outline-primary btn-icon" aria-label="검색"><i class="icon i-magnifying-glass"></i></button>
+                <button class="btn btn-soft-primary btn-icon" aria-label="수정"><i class="icon i-pencil"></i></button>
+                <button class="btn btn-ghost btn-icon" aria-label="더보기"><i class="icon i-ellipsis-vertical"></i></button>
+                <button class="btn btn-primary btn-icon btn-sm" aria-label="추가"><i class="icon icon-sm i-plus"></i></button>
+                <button class="btn btn-primary btn-icon btn-lg" aria-label="추가"><i class="icon icon-lg i-plus"></i></button>
+            </div>
+        </section>
+
+        <!-- Chip -->
+        <section id="chip" class="space-y-4">
+            <h2 class="text-xl font-semibold">Chip</h2>
+            <div class="flex flex-wrap gap-2">
+                <span class="chip">Default</span>
+                <span class="chip chip-primary">Primary</span>
+                <span class="chip chip-secondary">Secondary</span>
+                <span class="chip chip-success">Success</span>
+                <span class="chip chip-danger">Danger</span>
+                <span class="chip chip-warning">Warning</span>
+                <span class="chip chip-info">Info</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <span class="chip chip-sm">Small</span>
+                <span class="chip">Default</span>
+                <span class="chip chip-lg">Large</span>
+                <span class="chip"><span class="chip-icon"><i class="icon i-tag"></i></span>With icon</span>
+                <span class="chip"><img src="https://github.com/mdo.png" class="chip-img" alt="">With avatar</span>
+                <span class="chip chip-primary">한글 칩<button type="button" class="chip-dismiss" aria-label="삭제"></button></span>
+                <span class="chip"><span class="chip-icon"><i class="icon i-map-pin"></i></span>서울<button type="button" class="chip-dismiss" aria-label="삭제"></button></span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button type="button" class="chip">Default</button>
+                <button type="button" class="chip active">Active</button>
+                <button type="button" class="chip chip-success">Success</button>
+                <button type="button" class="chip chip-success active">Active</button>
+                <button type="button" class="chip" disabled>Disabled</button>
+                <a href="#" class="chip chip-info">Link chip</a>
+            </div>
+        </section>
+
+        <!-- Badge -->
+        <section id="badge" class="space-y-4">
+            <h2 class="text-xl font-semibold">Badge</h2>
+            <div class="flex flex-wrap gap-2">
+                <span class="badge badge-primary">Primary</span>
+                <span class="badge badge-secondary">Secondary</span>
+                <span class="badge badge-success badge-dot">Active</span>
+                <span class="badge badge-danger badge-dot">Failed</span>
+                <span class="badge badge-warning">Pending</span>
+                <span class="badge badge-info">Info</span>
+            </div>
+        </section>
+
+        <!-- Alert -->
+        <section id="alert" class="space-y-3">
+            <h2 class="text-xl font-semibold">Alert</h2>
+            <div class="alert alert-info alert-dismissible"><button type="button" class="alert-close" data-dismiss="alert" aria-label="닫기"></button><span class="alert-title">안내</span>새 버전이 배포되었습니다.</div>
+            <div class="alert alert-success alert-dismissible"><button type="button" class="alert-close" data-dismiss="alert" aria-label="닫기"></button><span class="alert-title">완료</span>저장되었습니다.</div>
+            <div class="alert alert-warning alert-dismissible"><button type="button" class="alert-close" data-dismiss="alert" aria-label="닫기"></button><span class="alert-title">주의</span>저장 공간이 90% 찼습니다.</div>
+            <div class="alert alert-danger alert-dismissible"><button type="button" class="alert-close" data-dismiss="alert" aria-label="닫기"></button><span class="alert-title">오류</span>요청을 처리하지 못했습니다.</div>
+        </section>
+
+        <!-- Card -->
+        <section id="card" class="space-y-4">
+            <h2 class="text-xl font-semibold">Card</h2>
+            <div class="grid gap-4 sm:grid-cols-3">
+                <div class="card">
+                    <div class="card-header">Header</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Card title</h3>
+                        <p class="card-text">카드 본문 텍스트입니다.</p>
+                    </div>
+                    <div class="card-footer">Footer</div>
+                </div>
+                <div class="card card-hover">
+                    <div class="card-body">
+                        <h3 class="card-title">Hover card</h3>
+                        <p class="card-text">마우스를 올려보세요.</p>
+                        <button class="btn btn-primary btn-sm mt-4">Go</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body flex items-center gap-3">
+                        <span class="avatar">KM</span>
+                        <div>
+                            <div class="font-medium">Kim Min</div>
+                            <div class="text-sm text-slate-500">Designer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form -->
+        <section id="form" class="space-y-4">
+            <h2 class="text-xl font-semibold">Form</h2>
+            <form class="card"><div class="card-body grid gap-5 sm:grid-cols-2">
+                <div>
+                    <label class="label" for="f1">Text</label>
+                    <input id="f1" class="input" placeholder="이름" />
+                    <p class="help">도움말 텍스트</p>
+                </div>
+                <div>
+                    <label class="label" for="f2">Invalid</label>
+                    <input id="f2" class="input is-invalid" value="wrong" />
+                    <p class="field-error">올바른 값을 입력하세요.</p>
+                </div>
+                <div>
+                    <label class="label" for="f3">Valid</label>
+                    <input id="f3" class="input is-valid" value="ok" />
+                </div>
+                <div>
+                    <label class="label" for="f4">Select</label>
+                    <select id="f4" class="select"><option>옵션 1</option><option>옵션 2</option></select>
+                </div>
+                <div>
+                    <label class="label">Input group</label>
+                    <div class="input-group">
+                        <span class="input-addon">https://</span>
+                        <input class="input" placeholder="example.com" />
+                        <button type="button" class="btn btn-primary">Go</button>
+                    </div>
+                </div>
+                <div>
+                    <label class="label" for="f5">Disabled</label>
+                    <input id="f5" class="input" disabled value="disabled" />
+                </div>
+                <div class="sm:col-span-2">
+                    <label class="label" for="f6">Textarea</label>
+                    <textarea id="f6" class="textarea" placeholder="내용"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center gap-6 sm:col-span-2">
+                    <label class="check-label"><input type="checkbox" class="check" checked /> Checkbox</label>
+                    <label class="check-label"><input type="radio" name="r" class="radio" checked /> Radio A</label>
+                    <label class="check-label"><input type="radio" name="r" class="radio" /> Radio B</label>
+                    <label class="check-label"><input type="checkbox" class="switch" checked /> Switch</label>
+                </div>
+            </div></form>
+        </section>
+
+        <!-- Table -->
+        <section id="table" class="space-y-4">
+            <h2 class="text-xl font-semibold">Table</h2>
+            <div class="table-wrap bg-white">
+                <table class="table table-hover table-striped">
+                    <thead><tr><th>Name</th><th>Role</th><th>Status</th><th class="text-right">Action</th></tr></thead>
+                    <tbody>
+                        <tr><td>Kim Min</td><td>Admin</td><td><span class="badge badge-success">Active</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                        <tr><td>Lee Jin</td><td>Editor</td><td><span class="badge badge-warning">Pending</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                        <tr><td>Park Su</td><td>Viewer</td><td><span class="badge badge-secondary">Inactive</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Nav / Tabs / Breadcrumb / Pagination -->
+        <section id="navigation" class="space-y-6">
+            <h2 class="text-xl font-semibold">Tabs · Breadcrumb · Pagination</h2>
+            <div data-tabs="t1" class="tabs">
+                <button class="tab active" data-tab="a">Overview</button>
+                <button class="tab" data-tab="b">Activity</button>
+                <button class="tab" data-tab="c">Settings</button>
+            </div>
+            <div class="text-sm text-slate-600">
+                <p data-tabpanel="t1:a">Overview 패널</p>
+                <p data-tabpanel="t1:b" hidden>Activity 패널</p>
+                <p data-tabpanel="t1:c" hidden>Settings 패널</p>
+            </div>
+            <div data-tabs="t2" class="tabs tabs-pill">
+                <button class="tab active" data-tab="a">Day</button>
+                <button class="tab" data-tab="b">Week</button>
+                <button class="tab" data-tab="c">Month</button>
+            </div>
+            <div data-tabs="t4" class="tabs tabs-switch">
+                <button class="tab active" data-tab="a">일간</button>
+                <button class="tab" data-tab="b">주간</button>
+                <button class="tab" data-tab="c">월간</button>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <div data-tabs="ts-primary" class="tabs tabs-switch tabs-switch-primary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="ts-secondary" class="tabs tabs-switch tabs-switch-secondary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="ts-success" class="tabs tabs-switch tabs-switch-success">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="ts-danger" class="tabs tabs-switch tabs-switch-danger">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="ts-warning" class="tabs tabs-switch tabs-switch-warning">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="ts-info" class="tabs tabs-switch tabs-switch-info">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <div data-tabs="tb-primary" class="tabs tabs-switch tabs-switch-bg-primary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tb-secondary" class="tabs tabs-switch tabs-switch-bg-secondary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tb-success" class="tabs tabs-switch tabs-switch-bg-success">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tb-danger" class="tabs tabs-switch tabs-switch-bg-danger">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tb-warning" class="tabs tabs-switch tabs-switch-bg-warning">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tb-info" class="tabs tabs-switch tabs-switch-bg-info">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-3 rounded-lg bg-chip p-3">
+                <div data-tabs="tt-primary" class="tabs tabs-switch tabs-switch-transparent tabs-switch-primary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tt-secondary" class="tabs tabs-switch tabs-switch-transparent tabs-switch-secondary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tt-success" class="tabs tabs-switch tabs-switch-transparent tabs-switch-success">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tt-danger" class="tabs tabs-switch tabs-switch-transparent tabs-switch-danger">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tt-warning" class="tabs tabs-switch tabs-switch-transparent tabs-switch-warning">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tt-info" class="tabs tabs-switch tabs-switch-transparent tabs-switch-info">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-3 rounded-lg bg-chip p-3">
+                <div data-tabs="tw-primary" class="tabs tabs-switch tabs-switch-white tabs-switch-primary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tw-secondary" class="tabs tabs-switch tabs-switch-white tabs-switch-secondary">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tw-success" class="tabs tabs-switch tabs-switch-white tabs-switch-success">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tw-danger" class="tabs tabs-switch tabs-switch-white tabs-switch-danger">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tw-warning" class="tabs tabs-switch tabs-switch-white tabs-switch-warning">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+                <div data-tabs="tw-info" class="tabs tabs-switch tabs-switch-white tabs-switch-info">
+                    <button class="tab active" data-tab="a">일간</button>
+                    <button class="tab" data-tab="b">주간</button>
+                    <button class="tab" data-tab="c">월간</button>
+                </div>
+            </div>
+            <nav class="breadcrumb">
+                <a href="#">Home</a><a href="#">Library</a><span aria-current="page">Data</span>
+            </nav>
+            <nav class="pagination">
+                <a class="page-link disabled" href="#">‹</a>
+                <a class="page-link active" href="#">1</a>
+                <a class="page-link" href="#">2</a>
+                <a class="page-link" href="#">3</a>
+                <a class="page-link" href="#">›</a>
+            </nav>
+        </section>
+
+        <!-- Overlay -->
+        <section id="overlay" class="space-y-4">
+            <h2 class="text-xl font-semibold">Modal · Dropdown · Tooltip</h2>
+            <div class="flex flex-wrap items-center gap-3">
+                <button class="btn btn-primary" data-modal-open="m1">Open modal</button>
+                <details class="dropdown">
+                    <summary class="btn btn-secondary">Dropdown ▾</summary>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">Profile</a>
+                        <a class="dropdown-item" href="#">Settings</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item text-danger-600" href="#">Sign out</a>
+                    </div>
+                </details>
+                <span class="tooltip" data-tip="툴팁입니다"><button class="btn btn-outline-primary">Hover me</button></span>
+            </div>
+            <dialog id="m1" class="modal">
+                <div class="modal-header">Modal title <button class="btn btn-ghost btn-icon btn-sm" data-modal-close>✕</button></div>
+                <div class="modal-body">&lt;dialog class="modal"&gt; 기반입니다. ESC / backdrop 동작은 브라우저 기본.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-ghost" data-modal-close>Cancel</button>
+                    <button class="btn btn-primary" data-modal-close>Save</button>
+                </div>
+            </dialog>
+        </section>
+
+        <!-- Stepper -->
+        <section id="stepper" class="space-y-6">
+            <h2 class="text-xl font-semibold">Stepper</h2>
+            <ol class="stepper">
+                <li class="stepper-item active">계정 만들기</li>
+                <li class="stepper-item active">이메일 확인</li>
+                <li class="stepper-item">프로필 설정</li>
+                <li class="stepper-item">완료</li>
+            </ol>
+            <ol class="stepper stepper-horizontal">
+                <li class="stepper-item active">Create account</li>
+                <li class="stepper-item active">Confirm email</li>
+                <li class="stepper-item">Update profile</li>
+                <li class="stepper-item">Finish</li>
+            </ol>
+            <ol class="stepper stepper-horizontal">
+                <li class="stepper-item stepper-item-primary active">Create account</li>
+                <li class="stepper-item stepper-item-success active">Confirm email</li>
+                <li class="stepper-item stepper-item-warning active">Update profile</li>
+                <li class="stepper-item stepper-item-danger active">Finish</li>
+            </ol>
+            <ol class="stepper stepper-horizontal w-full">
+                <li class="stepper-item stepper-item-success active"><div><div>계정 생성</div><span class="badge badge-success">완료</span></div></li>
+                <li class="stepper-item stepper-item-success active"><div><div>이메일 확인</div><span class="badge badge-success">완료</span></div></li>
+                <li class="stepper-item stepper-item-primary active"><div><div>프로필 설정</div><span class="badge badge-primary">진행중</span></div></li>
+                <li class="stepper-item"><div><div>완료</div><span class="badge badge-secondary">대기</span></div></li>
+            </ol>
+            <ol class="stepper stepper-vertical">
+                <li class="stepper-item active"><div><div class="font-semibold">Create</div><small class="text-ink-48">Create an account.</small></div></li>
+                <li class="stepper-item active"><div><div class="font-semibold">Confirm</div><small class="text-ink-48">Confirm your email.</small></div></li>
+                <li class="stepper-item"><div><div class="font-semibold">Set-up</div><small class="text-ink-48">Configure your profile.</small></div></li>
+                <li class="stepper-item"><div><div class="font-semibold">Finish</div><small class="text-ink-48">Welcome aboard!</small></div></li>
+            </ol>
+            <div class="stepper stepper-horizontal">
+                <a href="#" class="stepper-item active">Create account</a>
+                <a href="#" class="stepper-item active">Confirm email</a>
+                <a href="#" class="stepper-item">Update profile</a>
+                <a href="#" class="stepper-item">Finish</a>
+            </div>
+            <div class="stepper-overflow max-w-md">
+                <ol class="stepper stepper-horizontal">
+                    <li class="stepper-item active">Create account</li>
+                    <li class="stepper-item active">Verify email address</li>
+                    <li class="stepper-item">Complete profile setup</li>
+                    <li class="stepper-item">Add payment method</li>
+                    <li class="stepper-item">Finish onboarding</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Tree -->
+        <section id="tree" class="space-y-4">
+            <h2 class="text-xl font-semibold">Tree menu</h2>
+            <div class="grid gap-6 sm:grid-cols-2">
+                <ul class="tree card card-body max-w-xs">
+                    <li>
+                        <details open>
+                            <summary class="tree-item"><i class="icon i-folder-open"></i>프로젝트</summary>
+                            <ul>
+                                <li>
+                                    <details open>
+                                        <summary class="tree-item"><i class="icon i-folder"></i>src</summary>
+                                        <ul>
+                                            <li><a class="tree-item tree-leaf active" href="#"><i class="icon i-document-text"></i>main.js</a></li>
+                                            <li><a class="tree-item tree-leaf" href="#"><i class="icon i-document-text"></i>style.css</a></li>
+                                        </ul>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details>
+                                        <summary class="tree-item"><i class="icon i-folder"></i>pages</summary>
+                                        <ul>
+                                            <li><a class="tree-item tree-leaf" href="#"><i class="icon i-document"></i>index.html</a></li>
+                                        </ul>
+                                    </details>
+                                </li>
+                                <li><a class="tree-item tree-leaf" href="#"><i class="icon i-document"></i>package.json</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li><a class="tree-item tree-leaf" href="#"><i class="icon i-cog-6-tooth"></i>설정</a></li>
+                </ul>
+
+                <ul class="tree card card-body max-w-xs">
+                    <li><a class="tree-item tree-leaf" href="#">대시보드</a></li>
+                    <li>
+                        <details open>
+                            <summary class="tree-item">주문 관리<span class="badge badge-primary">12</span></summary>
+                            <ul>
+                                <li><a class="tree-item tree-leaf" href="#">신규 주문</a></li>
+                                <li><a class="tree-item tree-leaf" href="#">배송중</a></li>
+                                <li><a class="tree-item tree-leaf" href="#">완료</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary class="tree-item">회원 관리</summary>
+                            <ul>
+                                <li><a class="tree-item tree-leaf" href="#">회원 목록</a></li>
+                                <li><a class="tree-item tree-leaf" href="#">권한 설정</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Accordion / List / Progress / Spinner / Avatar -->
+        <section id="misc" class="space-y-6">
+            <h2 class="text-xl font-semibold">Accordion · List group · Progress · Avatar</h2>
+            <div class="accordion">
+                <details class="accordion-item" open><summary>첫 번째 항목</summary><div class="accordion-body">내용 1</div></details>
+                <details class="accordion-item"><summary>두 번째 항목</summary><div class="accordion-body">내용 2</div></details>
+            </div>
+            <div class="list-group max-w-sm">
+                <a class="list-item active" href="#">Inbox <span class="badge badge-primary">4</span></a>
+                <a class="list-item" href="#">Drafts</a>
+                <a class="list-item" href="#">Sent</a>
+            </div>
+            <div class="max-w-md space-y-3">
+                <div class="progress"><div class="progress-bar" style="width:65%"></div></div>
+                <div class="progress"><div class="progress-bar bg-success-600" style="width:30%"></div></div>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="avatar avatar-sm">A</span>
+                <span class="avatar">BK</span>
+                <span class="avatar avatar-lg">CL</span>
+                <span class="spinner"></span>
+                <span><span class="kbd">Ctrl</span> + <span class="kbd">K</span></span>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

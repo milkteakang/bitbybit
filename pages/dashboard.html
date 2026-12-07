@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard · bitbybit</title>
+    <script type="module" src="/site/main.js"></script>
+</head>
+<body class="bg-slate-50">
+    <div class="flex min-h-screen">
+        <aside class="hidden w-60 shrink-0 flex-col border-r border-slate-200 bg-white p-4 md:flex">
+            <a class="navbar-brand px-3 py-2" href="/">Acme</a>
+            <nav class="mt-4 flex flex-col gap-1">
+                <a class="nav-link active" href="#">📊 Overview</a>
+                <a class="nav-link" href="#">👥 Users</a>
+                <a class="nav-link" href="#">🧾 Orders</a>
+                <a class="nav-link" href="#">⚙️ Settings</a>
+            </nav>
+            <div class="mt-auto card"><div class="card-body">
+                <p class="text-sm font-medium">저장 공간</p>
+                <div class="progress mt-2"><div class="progress-bar" style="width:72%"></div></div>
+                <p class="help">7.2GB / 10GB</p>
+            </div></div>
+        </aside>
+
+        <div class="flex min-w-0 flex-1 flex-col">
+            <header class="flex items-center gap-4 border-b border-slate-200 bg-white px-6 py-3">
+                <input class="input max-w-xs" placeholder="검색…" />
+                <div class="ml-auto flex items-center gap-3">
+                    <span class="tooltip" data-tip="알림"><button class="btn btn-ghost btn-icon">🔔</button></span>
+                    <details class="dropdown dropdown-end">
+                        <summary class="cursor-pointer"><span class="avatar">KM</span></summary>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="#">Profile</a>
+                            <a class="dropdown-item" href="#">Settings</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger-600" href="/pages/auth.html">Sign out</a>
+                        </div>
+                    </details>
+                </div>
+            </header>
+
+            <main class="space-y-6 p-6">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <nav class="breadcrumb"><a href="#">Home</a><span aria-current="page">Overview</span></nav>
+                        <h1 class="mt-1 text-2xl font-bold">Overview</h1>
+                    </div>
+                    <button class="btn btn-primary" data-modal-open="new-user">+ 사용자 추가</button>
+                </div>
+
+                <div class="alert alert-info"><span class="alert-title">점검 안내</span>12/20 02:00–03:00 정기 점검이 있습니다.</div>
+
+                <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                    <div class="card"><div class="card-body"><p class="text-sm text-slate-500">매출</p><p class="mt-1 text-2xl font-bold">₩12.4M</p><span class="badge badge-success mt-2">+12%</span></div></div>
+                    <div class="card"><div class="card-body"><p class="text-sm text-slate-500">신규 가입</p><p class="mt-1 text-2xl font-bold">1,284</p><span class="badge badge-success mt-2">+4%</span></div></div>
+                    <div class="card"><div class="card-body"><p class="text-sm text-slate-500">주문</p><p class="mt-1 text-2xl font-bold">342</p><span class="badge badge-danger mt-2">-2%</span></div></div>
+                    <div class="card"><div class="card-body"><p class="text-sm text-slate-500">전환율</p><p class="mt-1 text-2xl font-bold">3.8%</p><span class="badge badge-secondary mt-2">0%</span></div></div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header flex items-center justify-between">
+                        최근 사용자
+                        <div data-tabs="d" class="tabs tabs-pill">
+                            <button class="tab active" data-tab="all">All</button>
+                            <button class="tab" data-tab="active">Active</button>
+                        </div>
+                    </div>
+                    <div data-tabpanel="d:all">
+                        <table class="table table-hover">
+                            <thead><tr><th>Name</th><th>Email</th><th>Status</th><th></th></tr></thead>
+                            <tbody>
+                                <tr><td>Kim Min</td><td>kim@acme.io</td><td><span class="badge badge-success badge-dot">Active</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                                <tr><td>Lee Jin</td><td>lee@acme.io</td><td><span class="badge badge-warning badge-dot">Pending</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                                <tr><td>Park Su</td><td>park@acme.io</td><td><span class="badge badge-success badge-dot">Active</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div data-tabpanel="d:active" hidden>
+                        <table class="table table-hover">
+                            <thead><tr><th>Name</th><th>Email</th><th>Status</th><th></th></tr></thead>
+                            <tbody>
+                                <tr><td>Kim Min</td><td>kim@acme.io</td><td><span class="badge badge-success badge-dot">Active</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                                <tr><td>Park Su</td><td>park@acme.io</td><td><span class="badge badge-success badge-dot">Active</span></td><td class="text-right"><button class="btn btn-ghost btn-sm">Edit</button></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="card-footer flex items-center justify-between">
+                        <span class="text-slate-500">3 results</span>
+                        <nav class="pagination">
+                            <a class="page-link disabled" href="#">‹</a>
+                            <a class="page-link active" href="#">1</a>
+                            <a class="page-link" href="#">2</a>
+                            <a class="page-link" href="#">›</a>
+                        </nav>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <dialog id="new-user" class="modal">
+        <form method="dialog">
+            <div class="modal-header">사용자 추가</div>
+            <div class="modal-body space-y-4">
+                <div><label class="label" for="n1">이름</label><input id="n1" class="input" required /></div>
+                <div><label class="label" for="n2">이메일</label><input id="n2" type="email" class="input" required /></div>
+                <div><label class="label" for="n3">권한</label><select id="n3" class="select"><option>Viewer</option><option>Editor</option><option>Admin</option></select></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" data-modal-close>취소</button>
+                <button class="btn btn-primary">추가</button>
+            </div>
+        </form>
+    </dialog>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bitbybit</title>
+    <script type="module" src="/site/main.js"></script>
+</head>
+<body class="bg-slate-50">
+    <header class="navbar">
+        <a class="navbar-brand" href="/">bit<span class="text-primary-600">by</span>bit</a>
+        <nav class="navbar-nav">
+            <a class="nav-link active" href="/">Home</a>
+            <a class="nav-link" href="/pages/components.html">Components</a>
+            <a class="nav-link" href="/pages/landing.html">Landing</a>
+            <a class="nav-link" href="/pages/dashboard.html">Dashboard</a>
+            <a class="nav-link" href="/pages/auth.html">Auth</a>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-6 py-16">
+        <h1 class="text-4xl font-bold tracking-tight">Tailwind 기반 컴포넌트 클래스 키트</h1>
+        <p class="mt-3 max-w-2xl text-slate-600">Bootstrap처럼 <code class="kbd">btn btn-primary</code> 한 줄로 쓰고, 필요하면 Tailwind 유틸리티로 덮어씁니다.</p>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2">
+            <a class="card card-hover" href="/pages/components.html">
+                <div class="card-body">
+                    <h2 class="card-title">Components</h2>
+                    <p class="card-text">모든 컴포넌트를 한 페이지에서 확인.</p>
+                </div>
+            </a>
+            <a class="card card-hover" href="/pages/landing.html">
+                <div class="card-body">
+                    <h2 class="card-title">Landing page</h2>
+                    <p class="card-text">navbar · hero · feature card · pricing · accordion FAQ 조합.</p>
+                </div>
+            </a>
+            <a class="card card-hover" href="/pages/dashboard.html">
+                <div class="card-body">
+                    <h2 class="card-title">Dashboard</h2>
+                    <p class="card-text">사이드바 · 통계 카드 · 테이블 · 탭 · 모달 · 드롭다운 조합.</p>
+                </div>
+            </a>
+            <a class="card card-hover" href="/pages/auth.html">
+                <div class="card-body">
+                    <h2 class="card-title">Auth / Form</h2>
+                    <p class="card-text">로그인 · 회원가입 폼, 검증 상태, 스위치·체크박스 조합.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./tokens.css";
+@import "./components/core.css";
+@import "./components/button-colors.css";
+@import "./components/colors.css";
+
+@theme {
+    --font-sans: 'Pretendard GOV Variable', 'Pretendard GOV', system-ui, sans-serif;
+}
