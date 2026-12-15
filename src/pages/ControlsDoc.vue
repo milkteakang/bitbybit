@@ -1,0 +1,35 @@
+<script setup>
+import { ref } from 'vue'
+import DocPage from '../components/doc/DocPage.vue'
+import DocH2 from '../components/doc/DocH2.vue'
+import DocExample from '../components/doc/DocExample.vue'
+import PropsTable from '../components/doc/PropsTable.vue'
+import WCheckbox from '../components/ui/WCheckbox.vue'
+import WRadio from '../components/ui/WRadio.vue'
+import WSwitch from '../components/ui/WSwitch.vue'
+
+const c = ref(true), r = ref('a'), s = ref(false)
+const cb = `<WCheckbox v-model="checked">약관 동의</WCheckbox>
+<WCheckbox disabled>비활성</WCheckbox>`
+const rd = `<WRadio v-model="pick" value="a">A</WRadio>
+<WRadio v-model="pick" value="b">B</WRadio>`
+const sw = `<WSwitch v-model="on">알림</WSwitch>`
+const rows = [
+    { name: 'v-model', type: 'boolean | any', desc: 'Checkbox/Switch: boolean, Radio: 선택된 value' }
+    , { name: 'value', type: 'string | number', desc: 'Radio 전용 값' }
+    , { name: 'size', type: "'medium' | 'small'", default: 'small', desc: 'Checkbox/Radio 24·20px, Switch 52×32 / 39×24 (Figma)' }
+    , { name: 'disabled', type: 'boolean', default: 'false', desc: '비활성' }
+]
+</script>
+
+<template>
+    <DocPage title="Checkbox · Radio · Switch" lead="선택 컨트롤. 모두 v-model 지원.">
+        <DocH2>Checkbox</DocH2>
+        <DocExample :code="cb"><WCheckbox v-model="c">약관 동의</WCheckbox><WCheckbox disabled>비활성</WCheckbox></DocExample>
+        <DocH2>Radio</DocH2>
+        <DocExample :code="rd"><WRadio v-model="r" value="a">A</WRadio><WRadio v-model="r" value="b">B</WRadio><WRadio v-model="r" value="c" disabled>C</WRadio></DocExample>
+        <DocH2>Switch</DocH2>
+        <DocExample :code="sw"><WSwitch v-model="s">알림</WSwitch><WSwitch disabled>비활성</WSwitch></DocExample>
+        <PropsTable :rows="rows" />
+    </DocPage>
+</template>

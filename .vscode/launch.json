@@ -1,30 +1,26 @@
 {
-    "version": "0.2.0",
-    "configurations": [
+    "version": "0.2.0"
+    , "configurations": [
         {
-            "name": "Dev server + Chrome"
-            , "type": "chrome"
+            "name": "Dev server (npm run dev)"
+            , "type": "node-terminal"
             , "request": "launch"
-            , "url": "http://localhost:4321"
-            , "webRoot": "${workspaceFolder}"
-            , "preLaunchTask": "vite: dev"
-            , "postDebugTask": "vite: stop"
+            , "command": "npm run dev"
+            , "cwd": "${workspaceFolder}"
         }
         , {
-            "name": "Dev server + Edge"
-            , "type": "msedge"
-            , "request": "launch"
-            , "url": "http://localhost:4321"
-            , "webRoot": "${workspaceFolder}"
-            , "preLaunchTask": "vite: dev"
-            , "postDebugTask": "vite: stop"
-        }
-        , {
-            "name": "Attach to Chrome (9222)"
+            "name": "Chrome (localhost:5432)"
             , "type": "chrome"
-            , "request": "attach"
-            , "port": 9222
-            , "webRoot": "${workspaceFolder}"
+            , "request": "launch"
+            , "url": "http://localhost:5432"
+            , "webRoot": "${workspaceFolder}/src"
+        }
+    ]
+    , "compounds": [
+        {
+            "name": "Dev + Chrome"
+            , "configurations": ["Dev server (npm run dev)", "Chrome (localhost:5432)"]
+            , "stopAll": true
         }
     ]
 }
