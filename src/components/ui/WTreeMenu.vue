@@ -6,6 +6,7 @@ import WTreeNode from './WTreeNode.vue'
 const props = defineProps({
     items: { type: Array, required: true }
     , size: { type: String, default: 'small' }          // large 48 | medium 40 | small 32
+    , color: { type: String, default: 'blue' }          // 선택 항목 팔레트 색 이름
     , selectParents: Boolean                            // 부모 노드도 선택 가능하게 (기본: 펼침/접힘만)
     , label: { type: String, default: 'tree' }
 })
@@ -19,7 +20,7 @@ const keyOf = el => el?.dataset.key
 const setFocus = k => { focusKey.value = k }
 function toggle(k) { expanded.value = expanded.value.includes(k) ? expanded.value.filter(x => x !== k) : [...expanded.value, k] }
 
-provide('wds-tree', { selected, expanded, focusKey, size: toRef(props, 'size'), selectParents: toRef(props, 'selectParents'), select: k => (selected.value = k), toggle, setFocus })
+provide('wds-tree', { selected, expanded, focusKey, size: toRef(props, 'size'), color: toRef(props, 'color'), selectParents: toRef(props, 'selectParents'), select: k => (selected.value = k), toggle, setFocus })
 
 function focusRow(el) {
     if (!el) return

@@ -16,8 +16,8 @@ const open = ref(false)
 <WModal v-model="open" title="삭제할까요?">
     삭제 후에는 되돌릴 수 없습니다.
     <template #footer>
-        <WButton variant="text" color="assistive" @click="open = false">취소</WButton>
-        <WButton color="negative" @click="open = false">삭제</WButton>
+        <WButton variant="text" color="gray" @click="open = false">취소</WButton>
+        <WButton color="red" @click="open = false">삭제</WButton>
     </template>
 </WModal>`
 const rows = [
@@ -33,7 +33,7 @@ const rows = [
             <WButton @click="open = true">열기</WButton>
             <WModal v-model="open" title="삭제할까요?">
                 삭제 후에는 되돌릴 수 없습니다.
-                <template #footer><WButton variant="text" color="assistive" @click="open = false">취소</WButton><WButton color="negative" @click="open = false">삭제</WButton></template>
+                <template #footer><WButton variant="text" color="gray" @click="open = false">취소</WButton><WButton color="red" @click="open = false">삭제</WButton></template>
             </WModal>
         </DocExample>
         <PropsTable :rows="rows" />

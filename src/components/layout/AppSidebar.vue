@@ -1,18 +1,17 @@
 <script setup>
 import { nav } from '../../routes.js'
+import WNavMenu from '../ui/WNavMenu.vue'
 
+const groups = nav.map(g => ({ label: g.group, items: g.items.map(i => ({ to: i.path, label: i.label })) }))
 const open = defineModel('open', { type: Boolean, default: true })
+const props = defineProps({ overlay: Boolean, top: { type: String, default: '3.5rem' } })   // overlay: 항상 화면 위에 뜨는 서랍형 (compact)
 const mobile = matchMedia('(max-width: 767px)')
 </script>
 
 <template>
-    <aside class="w-64 shrink-0 p-4 md:sticky md:top-14 md:h-[calc(100vh-3.5rem)] overflow-y-auto bg-bg-neutral-primary max-md:fixed max-md:inset-y-14 max-md:z-30 max-md:border-r max-md:border-line-neutral-secondary"
-        :class="open ? 'block' : 'hidden'" @click="mobile.matches && (open = false)">
-        <nav v-for="g in nav" :key="g.group" class="mb-6">
-            <p class="px-3 mb-1 typo-caption1 typo-bold text-fg-neutral-tertiary uppercase">{{ g.group }}</p>
-            <RouterLink v-for="i in g.items" :key="i.path" :to="i.path"
-                class="block px-3 py-1.5 rounded-[6px] typo-label1 text-fg-neutral-secondary hover:bg-surface-neutral-tertiary"
-                active-class="!bg-surface-brand-subtle !text-fg-brand-primary typo-bold">{{ i.label }}</RouterLink>
-        </nav>
+    <aside class="w-64 shrink-0 p-4 overflow-y-auto bg-bg-neutral-primary"
+        :class="[open ? 'block' : 'hidden', overlay ? 'fixed bottom-0 left-0 z-30 border-r border-line-neutral-secondary' : 'md:sticky md:top-14 md:h-[calc(100vh-3.5rem)] max-md:fixed max-md:inset-y-14 max-md:z-30 max-md:border-r max-md:border-line-neutral-secondary']"
+        :style="overlay ? { top } : undefined" @click="(overlay || mobile.matches) && (open = false)">
+        <WNavMenu :groups="groups" />
     </aside>
 </template>

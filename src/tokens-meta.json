@@ -325,6 +325,812 @@
             "effect-transparent-secondary"
         ]
     },
+    "palette": {
+        "blue": [
+            {
+                "step": "025",
+                "hex": "#f7fbff",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#eaf2fe",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#c9defe",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#9ec5ff",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#69a5ff",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#3385ff",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#0066ff",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#0054d1",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#003e9c",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#002966",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#001f4e",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#001536",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#000b1b",
+                "exact": false
+            }
+        ],
+        "sky": [
+            {
+                "step": "025",
+                "hex": "#f7fdff",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#e5f6fe",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#c4ecfe",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#a1e1ff",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#70d2ff",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#3dc2ff",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#00aeff",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#008dcf",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#006796",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#004261",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#003249",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#002130",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#001118",
+                "exact": false
+            }
+        ],
+        "cyan": [
+            {
+                "step": "025",
+                "hex": "#f7feff",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#defaff",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#b5f4ff",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#8aedff",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#57dff7",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#28d0ed",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#00bdde",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#0098b2",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#006f82",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#004854",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#003740",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#00252b",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#001316",
+                "exact": false
+            }
+        ],
+        "green": [
+            {
+                "step": "025",
+                "hex": "#f2fff6",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#d9ffe6",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#acfcc7",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#7df5a5",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#49e57d",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#1ed45a",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#00bf40",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#009632",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#006e25",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#004517",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#003512",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#00240c",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#001206",
+                "exact": false
+            }
+        ],
+        "lime": [
+            {
+                "step": "025",
+                "hex": "#f8fff2",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#e6ffd4",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#ccfca9",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#aef779",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#88f03e",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#6be016",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#58cf04",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#48ad00",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#347d00",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#225200",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#1a3e00",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#112900",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#091500",
+                "exact": false
+            }
+        ],
+        "orange": [
+            {
+                "step": "025",
+                "hex": "#fffcf7",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#fef4e6",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#fee6c6",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#ffd49c",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#ffc06e",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#ffa938",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#ff9200",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#d47800",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#9c5800",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#663a00",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#4e2c00",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#361e00",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#1b0f00",
+                "exact": false
+            }
+        ],
+        "vermilion": [
+            {
+                "step": "025",
+                "hex": "#fffaf7",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#feeee5",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#fed9c4",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#ffbd96",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#ff9b61",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#ff7b2e",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#ff5e00",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#c94a00",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#913500",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#592100",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#411800",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#290f00",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#150800",
+                "exact": false
+            }
+        ],
+        "red": [
+            {
+                "step": "025",
+                "hex": "#fffafa",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#feecec",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#fed5d5",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#ffb5b5",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#ff8c8c",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#ff6363",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#ff4242",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#e52222",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#b00c0c",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#730303",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#570202",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#3b0101",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#1e0101",
+                "exact": false
+            }
+        ],
+        "pink": [
+            {
+                "step": "025",
+                "hex": "#fffafe",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#feecfb",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#fed3f7",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#ffb8f3",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#ff94ed",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#fa73e3",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#f553da",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#d331b8",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#a81690",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#730560",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#58034a",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#3d0133",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#1f011a",
+                "exact": false
+            }
+        ],
+        "purple": [
+            {
+                "step": "025",
+                "hex": "#fefbff",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#f9edff",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#f2d6ff",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#e9baff",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#de96ff",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#d478ff",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#cb59ff",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#ad36e3",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#861cb8",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#580a7d",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#410662",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#290247",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#150124",
+                "exact": false
+            }
+        ],
+        "violet": [
+            {
+                "step": "025",
+                "hex": "#fbfaff",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#f0ecfe",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#dbd3fe",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#c0b0ff",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#9e86fc",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#7d5ef7",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#6541f2",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#4f29e5",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#3a16c9",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#23098f",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#1a066e",
+                "exact": false
+            },
+            {
+                "step": "950",
+                "hex": "#11024d",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#090127",
+                "exact": false
+            }
+        ],
+        "gray": [
+            {
+                "step": "025",
+                "hex": "#f7f7f7",
+                "exact": true
+            },
+            {
+                "step": "050",
+                "hex": "#dcdcdc",
+                "exact": true
+            },
+            {
+                "step": "100",
+                "hex": "#c4c4c4",
+                "exact": true
+            },
+            {
+                "step": "200",
+                "hex": "#b0b0b0",
+                "exact": true
+            },
+            {
+                "step": "300",
+                "hex": "#9b9b9b",
+                "exact": true
+            },
+            {
+                "step": "400",
+                "hex": "#8a8a8a",
+                "exact": true
+            },
+            {
+                "step": "500",
+                "hex": "#737373",
+                "exact": true
+            },
+            {
+                "step": "600",
+                "hex": "#5c5c5c",
+                "exact": true
+            },
+            {
+                "step": "700",
+                "hex": "#474747",
+                "exact": true
+            },
+            {
+                "step": "800",
+                "hex": "#2a2a2a",
+                "exact": true
+            },
+            {
+                "step": "900",
+                "hex": "#1c1c1c",
+                "exact": true
+            },
+            {
+                "step": "950",
+                "hex": "#171717",
+                "exact": true
+            },
+            {
+                "step": "975",
+                "hex": "#0f0f0f",
+                "exact": true
+            }
+        ]
+    },
     "atomic": {
         "blue": [
             "10",

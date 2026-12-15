@@ -20,7 +20,7 @@ import WButton from '@/components/ui/WButton.vue'
 <\/script>
 
 <template>
-    <WButton variant="solid" color="primary">확인</WButton>
+    <WButton variant="solid" color="blue">확인</WButton>
 </template>`
 </script>
 

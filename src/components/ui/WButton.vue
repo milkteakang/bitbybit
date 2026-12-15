@@ -3,7 +3,7 @@ import { computed } from 'vue'
 
 const props = defineProps({
     variant: { type: String, default: 'solid' }        // solid | outlined | text
-    , color: { type: String, default: 'primary' }      // primary | assistive | negative
+    , color: { type: String, default: 'blue' }         // 팔레트 색 이름
     , size: { type: String, default: 'small' }        // large | medium | small
     , disabled: Boolean
     , loading: Boolean
@@ -15,21 +15,16 @@ const SIZE = {
     , medium: 'h-10 px-4 rounded-ctl-md typo-label1 typo-bold gap-1.5'
     , small: 'h-8 px-3 rounded-ctl-sm typo-caption1 typo-bold gap-1'
 }
+// color = 팔레트 색 이름(blue, sky, cyan, green, lime, orange, vermilion, red, pink, purple, violet, gray)
 const TONE = {
-    'solid-primary': 'bg-surface-brand-primary text-white hover:bg-surface-brand-strong active:bg-surface-brand-heavy'
-    , 'solid-assistive': 'bg-surface-neutral-secondary text-fg-neutral-primary hover:bg-surface-neutral-strong'
-    , 'solid-negative': 'bg-surface-negative-strong text-fg-negative-strong hover:bg-fg-negative-primary/20'
-    , 'outlined-primary': 'border border-line-neutral-primary text-fg-brand-primary hover:bg-surface-brand-subtle'
-    , 'outlined-assistive': 'border border-line-neutral-primary text-fg-neutral-primary hover:bg-surface-neutral-tertiary'
-    , 'outlined-negative': 'border border-line-neutral-primary text-fg-negative-strong hover:bg-surface-negative-primary'
-    , 'text-primary': 'text-fg-brand-primary hover:bg-surface-brand-subtle'
-    , 'text-assistive': 'text-fg-neutral-secondary hover:bg-surface-neutral-tertiary'
-    , 'text-negative': 'text-fg-negative-primary hover:bg-surface-negative-primary'
+    solid: c => `bg-${c}-500 text-white hover:bg-${c}-600 active:bg-${c}-700`
+    , outlined: c => `border border-${c}-500 text-${c}-600 hover:bg-${c}-050`
+    , text: c => `text-${c}-600 hover:bg-${c}-050`
 }
 const cls = computed(() => [
     'inline-flex items-center justify-center whitespace-nowrap transition-colors cursor-pointer select-none'
     , 'disabled:bg-surface-disable-primary disabled:text-fg-disable-primary disabled:border-transparent disabled:cursor-not-allowed'
-    , SIZE[props.size], TONE[`${props.variant}-${props.color}`], props.block && 'w-full'
+    , SIZE[props.size], TONE[props.variant](props.color), props.block && 'w-full'
 ])
 </script>
 

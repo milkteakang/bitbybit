@@ -5,6 +5,27 @@ const kebab = s => s.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase()
 const GROUPS = ['foreground', 'background', 'surface', 'line', 'effect']
 const PREFIX = { foreground: 'fg', background: 'bg', surface: 'surface', line: 'line', effect: 'effect' }
 
+// Bootstrap 6 방식 팔레트: 이름(blue, gray ...) × 단계(025~975). WDS atomic 에서 파생, 없는 단계는 보간.
+const PALETTE_NAMES = {
+    blue: 'blue', 'light-blue': 'sky', cyan: 'cyan', green: 'green', lime: 'lime', orange: 'orange'
+    , 'red-orange': 'vermilion', red: 'red', pink: 'pink', purple: 'purple', violet: 'violet', neutral: 'gray'
+}
+const PALETTE_STEPS = [['025', 99], ['050', 95], ['100', 90], ['200', 80], ['300', 70], ['400', 60], ['500', 50]
+    , ['600', 40], ['700', 30], ['800', 20], ['900', 15], ['950', 10], ['975', 5]]
+const hex2rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16))
+const rgb2hex = c => '#' + c.map(v => Math.round(v).toString(16).padStart(2, '0')).join('')
+const buildPalette = scale => {
+    const pts = Object.entries(scale).map(([k, h]) => [Number(k), hex2rgb(h)]).sort((a, b) => a[0] - b[0])
+    pts.unshift([0, [0, 0, 0]])
+    return PALETTE_STEPS.map(([step, lv]) => {
+        const i = Math.max(0, pts.findIndex((p, n) => n < pts.length - 1 && p[0] <= lv && lv <= pts[n + 1][0]))
+        const [lo, hi] = [pts[i], pts[i + 1]]
+        const t = (lv - lo[0]) / (hi[0] - lo[0])
+        return [step, rgb2hex(lo[1].map((v, n) => v + (hi[1][n] - v) * t)), String(lv) in scale]
+    })
+}
+const palette = Object.fromEntries(Object.entries(PALETTE_NAMES).map(([from, name]) => [name, buildPalette(L.atomic[from.replace(/-(\w)/g, (_, c) => c.toUpperCase())])]))
+
 const flat = (obj, path = []) =>
     Object.entries(obj).flatMap(([k, v]) =>
         typeof v === 'object' ? flat(v, [...path, kebab(k)]) : [[[...path, kebab(k)].join('-'), v]])
@@ -38,6 +59,7 @@ for (const [name, scale] of Object.entries(L.atomic)) {
     if (name === 'common') continue
     for (const [step, hex] of Object.entries(scale)) out.push(`    --color-${kebab(name)}-${step}: ${hex};`)
 }
+for (const [name, steps] of Object.entries(palette)) steps.forEach(([step, hex]) => out.push(`    --color-${name}-${step}: ${hex};`))
 out.push('}')
 
 for (const [name, t] of Object.entries(L.typography)) {
@@ -47,6 +69,8 @@ out.push(`@utility typo-medium { font-weight: 500; }`)
 out.push(`@utility typo-bold { font-weight: 600; }`)
 // dynamic class names in doc pages (typo-${k}, shadow-wds-${s}) are not statically scannable
 out.push(`@source inline("typo-{${Object.keys(L.typography).map(kebab).join(',')}}");`)
+// WButton 등에서 `bg-${c}-500` 처럼 동적으로 조합하는 팔레트 클래스
+out.push(`@source inline("{bg,text,border,hover:bg,active:bg,peer-checked:bg,peer-checked:border,peer-focus-visible:outline,focus:border}-{${Object.keys(palette).join(',')}}-{${PALETTE_STEPS.map(s => s[0]).join(',')}}");`)
 out.push(`@source inline("shadow-wds-{${Object.keys(L.semantic.elevation.shadow.normal).join(',')}}");`)
 writeFileSync('src/styles/tokens.css', out.join('\n') + '\n')
 
@@ -57,6 +81,7 @@ const meta = {
     breakpoint: L.breakpoint,
     shadow: Object.keys(L.semantic.elevation.shadow.normal),
     semantic: Object.fromEntries(GROUPS.map(g => [PREFIX[g], semantic(L).filter(([k]) => k.startsWith(PREFIX[g] + '-')).map(([k]) => k)])),
+    palette: Object.fromEntries(Object.entries(palette).map(([k, v]) => [k, v.map(([step, hex, exact]) => ({ step, hex, exact }))])),
     atomic: Object.fromEntries(Object.entries(L.atomic).filter(([k]) => k !== 'common').map(([k, v]) => [kebab(k), Object.keys(v)])),
 }
 writeFileSync('src/tokens-meta.json', JSON.stringify(meta, null, 4))

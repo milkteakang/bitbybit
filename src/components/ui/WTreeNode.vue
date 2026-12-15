@@ -24,7 +24,7 @@ function activate() {
         <div role="treeitem" data-tree-row :data-key="node.key" :tabindex="tree.focusKey.value === node.key ? 0 : -1"
             :aria-expanded="hasChildren ? open : undefined" :aria-selected="selected" :aria-disabled="node.disabled || undefined" :aria-level="depth + 1"
             class="flex items-center gap-1.5 pr-2 cursor-pointer select-none transition-colors"
-            :class="[SIZE[size], selected ? 'bg-surface-brand-subtle text-fg-brand-primary typo-bold' : 'hover:bg-surface-neutral-tertiary', node.disabled && 'text-fg-disable-primary cursor-not-allowed hover:bg-transparent']"
+            :class="[SIZE[size], selected ? `bg-${tree.color.value}-050 text-${tree.color.value}-700 typo-bold` : 'hover:bg-surface-neutral-tertiary', node.disabled && 'text-fg-disable-primary cursor-not-allowed hover:bg-transparent']"
             :style="{ paddingLeft: depth * 16 + PAD[size] + 'px' }"
             @click="tree.setFocus(node.key); activate()">
             <span class="size-5 shrink-0 grid place-items-center">

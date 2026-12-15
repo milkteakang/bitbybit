@@ -11,18 +11,18 @@ export const nav = [
     , { group: 'Components', items: [
         { path: '/c/button', label: 'Button', comp: () => import('./pages/ButtonDoc.vue') }
         , { path: '/c/chip', label: 'Chip', comp: () => import('./pages/ChipDoc.vue') }
-        , { path: '/c/badge', label: 'Badge', comp: () => import('./pages/BadgeDoc.vue') }
-        , { path: '/c/text-field', label: 'TextField', comp: () => import('./pages/TextFieldDoc.vue') }
+        , { path: '/c/badge', label: 'Badge · Push Badge', comp: () => import('./pages/BadgeDoc.vue') }
+        , { path: '/c/text-field', label: 'TextField · Textarea · Form Control', comp: () => import('./pages/TextFieldDoc.vue') }
         , { path: '/c/controls', label: 'Checkbox · Radio · Switch', comp: () => import('./pages/ControlsDoc.vue') }
-        , { path: '/c/input-more', label: 'Textarea · Select · Form · Segmented', comp: () => import('./pages/InputMoreDoc.vue') }
-        , { path: '/c/alert', label: 'Alert', comp: () => import('./pages/AlertDoc.vue') }
-        , { path: '/c/feedback-more', label: 'Toast · Snackbar · Push Badge', comp: () => import('./pages/FeedbackMoreDoc.vue') }
+        , { path: '/c/input-more', label: 'Select · Auto Complete', comp: () => import('./pages/InputMoreDoc.vue') }
+        , { path: '/c/alert', label: 'Alert · Toast · Snackbar', comp: () => import('./pages/AlertDoc.vue') }
         , { path: '/c/card', label: 'Card', comp: () => import('./pages/CardDoc.vue') }
         , { path: '/c/modal', label: 'Modal', comp: () => import('./pages/ModalDoc.vue') }
-        , { path: '/c/tree-menu', label: 'Tree Menu', comp: () => import('./pages/TreeMenuDoc.vue') }
-        , { path: '/c/tabs', label: 'Tabs', comp: () => import('./pages/TabsDoc.vue') }
-        , { path: '/c/presentation', label: 'Tooltip · Menu · Auto Complete', comp: () => import('./pages/PresentationDoc.vue') }
-        , { path: '/c/navigation', label: 'Category · Pagination', comp: () => import('./pages/NavigationDoc.vue') }
+        , { path: '/c/menu', label: 'Menu · Nav Menu · Tree Menu', comp: () => import('./pages/MenuDoc.vue') }
+        , { path: '/c/tabs', label: 'Tabs · Segmented Control', comp: () => import('./pages/TabsDoc.vue') }
+        , { path: '/c/tooltip', label: 'Tooltip', comp: () => import('./pages/TooltipDoc.vue') }
+        , { path: '/c/scroll-bar', label: 'Scroll Bar', comp: () => import('./pages/ScrollBarDoc.vue') }
+        , { path: '/c/navigation', label: 'Page Counter · Pagination', comp: () => import('./pages/NavigationDoc.vue') }
         , { path: '/c/misc', label: 'Avatar · Spinner', comp: () => import('./pages/MiscDoc.vue') }
     ] }
     , { group: 'Examples', items: [

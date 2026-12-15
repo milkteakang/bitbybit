@@ -4,11 +4,11 @@ import WCard from '../components/ui/WCard.vue'
 </script>
 
 <template>
-    <DocPage title="WDS Vue Guide" lead="Vue 3 + Vite + Tailwind CSS v4 로 만든 컴포넌트 사용 가이드.">
+    <DocPage title="bitbybit" lead="Vue 3 + Vite + Tailwind CSS v4 로 만든 컴포넌트 사용 가이드.">
         <div class="grid gap-4 sm:grid-cols-2">
-            <WCard title="디자인 토큰" elevated>@montage-ui/theme 의 semantic · atomic · typography · radius · shadow 값을 빌드 시 CSS 변수와 Tailwind 유틸리티로 변환합니다. 라이트/다크 자동 대응.</WCard>
-            <WCard title="폰트" elevated>Pretendard Variable 사용.</WCard>
-            <WCard title="컴포넌트" elevated>Button, Badge, TextField, Checkbox, Radio, Switch, Alert, Card, Modal, Tabs 등 Tailwind 유틸리티 기반 SFC.</WCard>
+            <WCard title="디자인 토큰" elevated>@montage-ui/theme 의 semantic · atomic · typography · radius · shadow 값을 빌드 시 CSS 변수와 Tailwind 유틸리티로 변환합니다. 라이트/다크 자동 대응. 폰트는 Pretendard Variable 입니다.</WCard>
+            <WCard title="색상 팔레트" elevated>blue, sky, cyan, green, lime, orange, vermilion, red, pink, purple, violet, gray 12색을 025 ~ 975 단계로 제공합니다. <code class="font-mono">bg-blue-500</code> 처럼 쓰고, 컴포넌트는 <code class="font-mono">color="blue"</code> 로 색 이름을 지정합니다.</WCard>
+            <WCard title="컴포넌트" elevated>Button, Chip, Badge, TextField, Select, Checkbox, Radio, Switch, Alert, Toast, Card, Modal, Tabs, Menu 등 Tailwind 유틸리티 기반 SFC.</WCard>
             <WCard title="사용법" elevated>각 페이지에서 Preview / Code 탭으로 라이브 예제와 복사 가능한 코드, Props 표를 제공합니다.</WCard>
         </div>
 

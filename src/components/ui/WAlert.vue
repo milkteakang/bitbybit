@@ -2,16 +2,10 @@
 import { computed } from 'vue'
 
 const props = defineProps({
-    type: { type: String, default: 'info' }   // info | success | warning | error
+    color: { type: String, default: 'blue' }   // 팔레트 색 이름
     , title: String
 })
-const TONE = {
-    info: 'bg-surface-brand-subtle border-line-brand-primary text-fg-brand-primary'
-    , success: 'bg-surface-positive-primary border-line-positive-primary text-fg-positive-primary'
-    , warning: 'bg-surface-cautionary-primary border-line-cautionary-primary text-fg-cautionary-primary'
-    , error: 'bg-surface-negative-primary border-line-negative-primary text-fg-negative-primary'
-}
-const cls = computed(() => ['rounded-ctl-sm border px-4 py-3', TONE[props.type]])
+const cls = computed(() => [`rounded-ctl-sm border px-4 py-3 bg-${props.color}-050 border-${props.color}-200 text-${props.color}-700`])
 </script>
 
 <template>
