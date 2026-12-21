@@ -24,7 +24,7 @@ const inline = `<p class="typo-body1">
     <mark class="bg-yellow-200 px-0.5 rounded-sm">강조</mark>,
     <small class="typo-caption1">작은 글씨</small>,
     H<sub>2</sub>O, x<sup>2</sup>,
-    <code class="font-mono typo-caption1 bg-gray-100 px-1 rounded-sm">code</code>,
+    <code class="font-mono typo-caption1 bg-gray-100 dark:bg-gray-800 px-1 rounded-sm">code</code>,
     <kbd class="font-mono typo-caption1 border border-gray-300 rounded-sm px-1">Ctrl</kbd>,
     <a class="text-blue-600 underline underline-offset-2 hover:text-blue-700" href="#">링크</a>
 </p>`
@@ -50,7 +50,7 @@ const quote = `<blockquote class="border-l-4 border-gray-300 pl-4 typo-body1 tex
     인용문
 </blockquote>
 <hr class="border-line-neutral-secondary" />
-<pre class="font-mono typo-caption1 bg-gray-100 rounded-ctl-md p-3 overflow-auto">코드 블록</pre>`
+<pre class="font-mono typo-caption1 bg-gray-100 dark:bg-gray-800 rounded-ctl-md p-3 overflow-auto">코드 블록</pre>`
 </script>
 
 <template>
