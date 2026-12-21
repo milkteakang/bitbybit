@@ -1,12 +1,12 @@
 <script setup>
 import { computed, ref } from 'vue'
-import WButton from '../../components/ui/WButton.vue'
-import WBadge from '../../components/ui/WBadge.vue'
-import WCheckbox from '../../components/ui/WCheckbox.vue'
-import WPagination from '../../components/ui/WPagination.vue'
-import WSelect from '../../components/ui/WSelect.vue'
-import WTabs from '../../components/ui/WTabs.vue'
-import WTextField from '../../components/ui/WTextField.vue'
+import WButton from '../components/ui/WButton.vue'
+import WBadge from '../components/ui/WBadge.vue'
+import WCheckbox from '../components/ui/WCheckbox.vue'
+import WPagination from '../components/ui/WPagination.vue'
+import WSelect from '../components/ui/WSelect.vue'
+import WTabs from '../components/ui/WTabs.vue'
+import WTextField from '../components/ui/WTextField.vue'
 
 const tab = ref('stock')
 

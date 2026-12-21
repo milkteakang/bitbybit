@@ -65,12 +65,12 @@ const keys = [
     , ['Enter / Space', '선택 (부모는 펼침/접힘)']
 ]
 const navGroups = [
-    { label: 'Foundations', items: [{ to: '/colors', label: 'Colors' }, { to: '/typography', label: 'Typography' }] }
-    , { label: 'Components', items: [{ to: '/c/button', label: 'Button' }, { to: '/c/menu', label: 'Menu · Tree Menu' }, { to: '/c/chip', label: 'Chip' }] }
+    { label: 'Foundations', items: [{ to: '/manual/colors', label: 'Colors' }, { to: '/manual/typography', label: 'Typography' }] }
+    , { label: 'Components', items: [{ to: '/manual/c/button', label: 'Button' }, { to: '/manual/c/menu', label: 'Menu · Tree Menu' }, { to: '/manual/c/chip', label: 'Chip' }] }
 ]
 const navCode = `<WNavMenu :groups="[
-    { label: 'Foundations', items: [{ to: '/colors', label: 'Colors' }] }
-    , { label: 'Components', items: [{ to: '/c/button', label: 'Button' }, { to: '/c/menu', label: 'Menu' }] }
+    { label: 'Foundations', items: [{ to: '/manual/colors', label: 'Colors' }] }
+    , { label: 'Components', items: [{ to: '/manual/c/button', label: 'Button' }, { to: '/manual/c/menu', label: 'Menu' }] }
 ]" color="blue" />
 <!-- RouterLink 기반. 현재 경로 항목이 color 로 강조됨 (사이드바에 사용) -->`
 const navRows = [
