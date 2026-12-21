@@ -9,11 +9,6 @@ import WTabs from '../../components/ui/WTabs.vue'
 import WTextField from '../../components/ui/WTextField.vue'
 
 const tab = ref('stock')
-const tabs = [
-    { key: 'stock', label: '재고현황' }
-    , { key: 'inout', label: '입출고내역' }
-    , { key: 'order', label: '발주관리' }
-]
 
 const warehouse = ref('all')
 const warehouses = [
@@ -71,6 +66,11 @@ const allChecked = computed({
 })
 const toggle = (code, on) => { selected.value = on ? [...selected.value, code] : selected.value.filter(c => c !== code) }
 const page = ref(1)
+const tabs = computed(() => [
+    { key: 'stock', label: `재고현황 ${items.length}` }
+    , { key: 'inout', label: '입출고내역 124' }
+    , { key: 'order', label: '발주관리 12' }
+])
 </script>
 
 <template>
@@ -100,7 +100,7 @@ const page = ref(1)
         </div>
 
         <div class="overflow-x-auto rounded-ctl-md border border-line-neutral-secondary">
-            <table class="w-full typo-label2 whitespace-nowrap">
+            <table class="w-full typo-label1 whitespace-nowrap">
                 <thead class="bg-surface-neutral-tertiary text-fg-neutral-secondary">
                     <tr class="[&>th]:h-9 [&>th]:px-3 [&>th]:text-left [&>th]:font-medium">
                         <th class="w-10"><WCheckbox v-model="allChecked" /></th>
@@ -130,7 +130,7 @@ const page = ref(1)
         </div>
 
         <div class="flex items-center justify-between">
-            <span class="typo-caption1 text-fg-neutral-secondary">총 {{ rows.length }}건 · 선택 {{ selected.length }}건</span>
+            <span class="typo-label1 text-fg-neutral-secondary">총 {{ rows.length }}건 · 선택 {{ selected.length }}건</span>
             <WPagination v-model="page" :total="5" />
         </div>
     </div>
