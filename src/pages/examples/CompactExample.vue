@@ -85,7 +85,7 @@ const tabs = computed(() => [
 
         <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
             <div v-for="s in summary" :key="s.label" class="rounded-ctl-md border border-line-neutral-secondary p-3">
-                <div class="typo-caption1 text-fg-neutral-secondary">{{ s.label }}</div>
+                <div class="typo-label1 text-fg-neutral-secondary">{{ s.label }}</div>
                 <div class="mt-1 text-right typo-title1 typo-bold" :class="`text-${s.color}-700`">{{ s.value }}</div>
             </div>
         </div>
