@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Table</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">데이터를 행과 열로 표시합니다. 기본 크기는 small, 헤더는 기본 좌측 정렬이고 text-right · text-center 클래스로 바꿉니다. Figma 에는 없는 컴포넌트입니다.</p>
+        <div class="mt-8">
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap">
+                        <table class="wds-table wds-sm">
+                            <thead>
+                                <tr>
+                                    <th scope="col">품목</th>
+                                    <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                    <th scope="col">상태</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>볼펜</td>
+                                    <td class="text-right" style="width: 96px;">120</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>노트</td>
+                                    <td class="text-right" style="width: 96px;">8</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>스테이플러</td>
+                                    <td class="text-right" style="width: 96px;">0</td>
+                                    <td>품절</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Cell 내용</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap">
+                        <table class="wds-table wds-sm">
+                            <thead>
+                                <tr>
+                                    <th scope="col">품목</th>
+                                    <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                    <th scope="col">상태</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>볼펜</td>
+                                    <td class="text-right" style="width: 96px;">120</td>
+                                    <td>
+                                        <span class="wds-badge wds-sm wds-green">정상</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>노트</td>
+                                    <td class="text-right" style="width: 96px;">8</td>
+                                    <td>
+                                        <span class="wds-badge wds-sm wds-orange">부족</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>스테이플러</td>
+                                    <td class="text-right" style="width: 96px;">0</td>
+                                    <td>
+                                        <span class="wds-badge wds-sm wds-red">품절</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Options</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full space-y-6">
+                        <div class="wds-table-wrap">
+                            <table class="wds-table wds-sm wds-table-striped">
+                                <caption>striped</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap">
+                            <table class="wds-table wds-sm wds-table-hover">
+                                <caption>hover</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap wds-table-bordered">
+                            <table class="wds-table wds-sm">
+                                <caption>bordered</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap">
+                            <table class="wds-table wds-xs">
+                                <caption>size=xsmall</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap">
+                            <table class="wds-table wds-lg">
+                                <caption>size=large</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Border · Background color</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid gap-6 sm:grid-cols-2">
+                        <div class="wds-table-wrap wds-blue">
+                            <table class="wds-table wds-sm wds-table-striped wds-table-hover">
+                                <caption>color=blue</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap wds-table-bordered" style="--t-line: var(--wds-palette-red-200);">
+                            <table class="wds-table wds-sm">
+                                <caption>border-color=red</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap" style="--t-fill: var(--wds-palette-green-050); --t-stripe: color-mix(in srgb, var(--wds-palette-green-500) 10%, transparent); --t-hover: color-mix(in srgb, var(--wds-palette-green-500) 18%, transparent); --t-text: var(--wds-palette-green-700);">
+                            <table class="wds-table wds-sm wds-table-striped">
+                                <caption>fill-color=green</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap wds-purple wds-table-bordered">
+                            <table class="wds-table wds-sm wds-table-hover">
+                                <caption>color=purple + bordered</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Radius</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid gap-6 sm:grid-cols-2">
+                        <div class="wds-table-wrap wds-blue wds-table-bordered wds-table-round-none">
+                            <table class="wds-table wds-sm">
+                                <caption>radius=none</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap wds-blue wds-table-bordered wds-table-round-small">
+                            <table class="wds-table wds-sm">
+                                <caption>radius=small</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap wds-blue wds-table-bordered wds-table-round-medium">
+                            <table class="wds-table wds-sm">
+                                <caption>radius=medium</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="wds-table-wrap wds-blue wds-table-bordered wds-table-round-large">
+                            <table class="wds-table wds-sm">
+                                <caption>radius=large</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">품목</th>
+                                        <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                        <th scope="col">상태</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>볼펜</td>
+                                        <td class="text-right" style="width: 96px;">120</td>
+                                        <td>정상</td>
+                                    </tr>
+                                    <tr>
+                                        <td>노트</td>
+                                        <td class="text-right" style="width: 96px;">8</td>
+                                        <td>부족</td>
+                                    </tr>
+                                    <tr>
+                                        <td>스테이플러</td>
+                                        <td class="text-right" style="width: 96px;">0</td>
+                                        <td>품절</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Grid column width</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap wds-table-bordered">
+                        <table class="wds-table wds-sm wds-table-fixed">
+                            <thead>
+                                <tr>
+                                    <th scope="col" class="wds-col" style="--c-xs: 50%; --c-md: 41.66666666666667%;">품목 (col 6, md 5)</th>
+                                    <th scope="col" class="text-right wds-col" style="--c-xs: 25%; --c-md: 16.666666666666664%;">수량 (col 3, md 2)</th>
+                                    <th scope="col" class="wds-col" style="--c-xs: 25%; --c-md: 41.66666666666667%;">상태 (col 3, md 5)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="wds-col" style="--c-xs: 50%; --c-md: 41.66666666666667%;">볼펜</td>
+                                    <td class="text-right wds-col" style="--c-xs: 25%; --c-md: 16.666666666666664%;">120</td>
+                                    <td class="wds-col" style="--c-xs: 25%; --c-md: 41.66666666666667%;">정상</td>
+                                </tr>
+                                <tr>
+                                    <td class="wds-col" style="--c-xs: 50%; --c-md: 41.66666666666667%;">노트</td>
+                                    <td class="text-right wds-col" style="--c-xs: 25%; --c-md: 16.666666666666664%;">8</td>
+                                    <td class="wds-col" style="--c-xs: 25%; --c-md: 41.66666666666667%;">부족</td>
+                                </tr>
+                                <tr>
+                                    <td class="wds-col" style="--c-xs: 50%; --c-md: 41.66666666666667%;">스테이플러</td>
+                                    <td class="text-right wds-col" style="--c-xs: 25%; --c-md: 16.666666666666664%;">0</td>
+                                    <td class="wds-col" style="--c-xs: 25%; --c-md: 41.66666666666667%;">품절</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Grid column width — 마크업 (th, td)</h2>
+            <p class="typo-body2 text-fg-neutral-secondary">th, td 에 <code>col-N</code>, <code>col-auto</code>, <code>col-md-N</code> 등을 직접 쓸 수 있습니다 (N = 1~12). 한 행의 합이 12 가 되도록 지정하고 표에 <code>wds-table-fixed</code> 를 줍니다.</p>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap wds-table-bordered">
+                        <table class="wds-table wds-sm wds-table-fixed">
+                            <thead>
+                                <tr>
+                                    <th class="col-6 col-md-5">품목</th>
+                                    <th class="col-3 col-md-2">수량</th>
+                                    <th class="col-3 col-md-5">상태</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>볼펜</td>
+                                    <td>120</td>
+                                    <td>정상</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Sort</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap">
+                        <table class="wds-table wds-sm">
+                            <thead>
+                                <tr>
+                                    <th scope="col" data-wds-sort>품목</th>
+                                    <th scope="col" class="text-right" data-wds-sort style="width: 96px;">수량</th>
+                                    <th scope="col" data-wds-sort>상태</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>볼펜</td>
+                                    <td class="text-right" style="width: 96px;">120</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>노트</td>
+                                    <td class="text-right" style="width: 96px;">8</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>스테이플러</td>
+                                    <td class="text-right" style="width: 96px;">0</td>
+                                    <td>품절</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Sticky header</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap wds-table-scroll" style="max-height: 200px;">
+                        <table class="wds-table wds-sm wds-table-hover">
+                            <thead>
+                                <tr>
+                                    <th scope="col">품목</th>
+                                    <th scope="col" class="text-right" style="width: 96px;">수량</th>
+                                    <th scope="col">상태</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>품목 1</td>
+                                    <td class="text-right" style="width: 96px;">0</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 2</td>
+                                    <td class="text-right" style="width: 96px;">7</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 3</td>
+                                    <td class="text-right" style="width: 96px;">14</td>
+                                    <td>품절</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 4</td>
+                                    <td class="text-right" style="width: 96px;">21</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 5</td>
+                                    <td class="text-right" style="width: 96px;">28</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 6</td>
+                                    <td class="text-right" style="width: 96px;">35</td>
+                                    <td>품절</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 7</td>
+                                    <td class="text-right" style="width: 96px;">42</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 8</td>
+                                    <td class="text-right" style="width: 96px;">49</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 9</td>
+                                    <td class="text-right" style="width: 96px;">6</td>
+                                    <td>품절</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 10</td>
+                                    <td class="text-right" style="width: 96px;">13</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 11</td>
+                                    <td class="text-right" style="width: 96px;">20</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 12</td>
+                                    <td class="text-right" style="width: 96px;">27</td>
+                                    <td>품절</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 13</td>
+                                    <td class="text-right" style="width: 96px;">34</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 14</td>
+                                    <td class="text-right" style="width: 96px;">41</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 15</td>
+                                    <td class="text-right" style="width: 96px;">48</td>
+                                    <td>품절</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 16</td>
+                                    <td class="text-right" style="width: 96px;">5</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 17</td>
+                                    <td class="text-right" style="width: 96px;">12</td>
+                                    <td>부족</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 18</td>
+                                    <td class="text-right" style="width: 96px;">19</td>
+                                    <td>품절</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 19</td>
+                                    <td class="text-right" style="width: 96px;">26</td>
+                                    <td>정상</td>
+                                </tr>
+                                <tr>
+                                    <td>품목 20</td>
+                                    <td class="text-right" style="width: 96px;">33</td>
+                                    <td>부족</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">직접 작성</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="wds-table-wrap">
+                        <table class="wds-table wds-sm">
+                            <thead>
+                                <tr>
+                                    <th>품목</th>
+                                    <th>수량</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>볼펜</td>
+                                    <td>120</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Classes</h2>
+            <div class="my-6 overflow-x-auto rounded-wds-10 border border-line-neutral-secondary">
+                <table class="w-full text-left typo-label2">
+                    <thead class="bg-bg-neutral-secondary text-fg-neutral-tertiary">
+                        <tr>
+                            <th class="px-4 py-2.5">Class</th>
+                            <th class="px-4 py-2.5">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-table-wrap > table.wds-table</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">표</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-table-striped · -hover · -fixed</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">줄무늬 · hover · table-layout fixed</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-table-bordered · -round-none|small|medium|large</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">테두리 · 모서리 (wrap)</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-table-sticky · -scroll</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">헤더 고정 (wrap)</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">th[data-wds-sort]</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">클릭 정렬</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">col-{1~12} · col-{sm|md|lg|xl}-{n}</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">12칸 열 너비</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-lg · wds-md · wds-sm(기본) · wds-xs</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">행 높이</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-{색}</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">blue sky cyan green lime orange vermilion red pink purple violet gray</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

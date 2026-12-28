@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select · Auto Complete · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Select · Auto Complete</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">Figma Selection and Input 영역의 나머지 입력류.</p>
+        <div class="mt-8">
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Select</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full max-w-xs min-h-60">
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-placeholder">
+                                <span class="truncate" data-wds-value>도시 선택</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-blue absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Auto Complete</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full max-w-xs min-h-56">
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="도시 검색" class="wds-input wds-sm" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-blue">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Colors</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid grid-cols-2 sm:grid-cols-3 gap-3">
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-blue wds-placeholder">
+                                <span class="truncate" data-wds-value>blue</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-blue absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-sky wds-placeholder">
+                                <span class="truncate" data-wds-value>sky</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-sky absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-cyan wds-placeholder">
+                                <span class="truncate" data-wds-value>cyan</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-cyan absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-green wds-placeholder">
+                                <span class="truncate" data-wds-value>green</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-green absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-lime wds-placeholder">
+                                <span class="truncate" data-wds-value>lime</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-lime absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-orange wds-placeholder">
+                                <span class="truncate" data-wds-value>orange</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-orange absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-vermilion wds-placeholder">
+                                <span class="truncate" data-wds-value>vermilion</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-vermilion absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-red wds-placeholder">
+                                <span class="truncate" data-wds-value>red</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-red absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-pink wds-placeholder">
+                                <span class="truncate" data-wds-value>pink</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-pink absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-purple wds-placeholder">
+                                <span class="truncate" data-wds-value>purple</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-purple absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-violet wds-placeholder">
+                                <span class="truncate" data-wds-value>violet</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-violet absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                        <details class="wds-dropdown w-full">
+                            <summary class="wds-input wds-select-trigger wds-sm wds-gray wds-placeholder">
+                                <span class="truncate" data-wds-value>gray</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </summary>
+                            <ul role="listbox" class="wds-menu wds-gray absolute z-20 mt-1">
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">서울</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">부산</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                    <span class="flex-1">대구</span>
+                                </li>
+                                <li role="option" class="wds-menu-item" aria-selected="false">
+                                    <span class="flex-1">제주</span>
+                                </li>
+                            </ul>
+                        </details>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid grid-cols-2 sm:grid-cols-3 gap-3">
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="blue" class="wds-input wds-sm wds-blue" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-blue">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="sky" class="wds-input wds-sm wds-sky" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-sky">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="cyan" class="wds-input wds-sm wds-cyan" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-cyan">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="green" class="wds-input wds-sm wds-green" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-green">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="lime" class="wds-input wds-sm wds-lime" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-lime">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="orange" class="wds-input wds-sm wds-orange" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-orange">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="vermilion" class="wds-input wds-sm wds-vermilion" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-vermilion">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="red" class="wds-input wds-sm wds-red" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-red">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="pink" class="wds-input wds-sm wds-pink" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-pink">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="purple" class="wds-input wds-sm wds-purple" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-purple">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="violet" class="wds-input wds-sm wds-violet" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-violet">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="relative w-full" data-wds-autocomplete>
+                            <input placeholder="gray" class="wds-input wds-sm wds-gray" autocomplete="off">
+                            <div class="wds-dropdown-panel" hidden>
+                                <ul role="listbox" class="wds-menu wds-gray">
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">서울</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">부산</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false" aria-disabled="true">
+                                        <span class="flex-1">대구</span>
+                                    </li>
+                                    <li role="option" class="wds-menu-item" aria-selected="false">
+                                        <span class="flex-1">제주</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Classes</h2>
+            <div class="my-6 overflow-x-auto rounded-wds-10 border border-line-neutral-secondary">
+                <table class="w-full text-left typo-label2">
+                    <thead class="bg-bg-neutral-secondary text-fg-neutral-tertiary">
+                        <tr>
+                            <th class="px-4 py-2.5">Class</th>
+                            <th class="px-4 py-2.5">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">select.wds-input</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">네이티브 셀렉트</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">details.wds-dropdown > summary.wds-input.wds-select-trigger + ul.wds-menu</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">커스텀 셀렉트. [data-wds-value] 에 선택값 표시</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">data-wds-autocomplete</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">input + .wds-dropdown-panel 자동완성</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-select 이벤트</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">선택 시 메뉴에서 발생 (detail.value)</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-lg · wds-md · wds-sm(기본) · wds-xs</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">크기</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-{색}</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">blue sky cyan green lime orange vermilion red pink purple violet gray</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

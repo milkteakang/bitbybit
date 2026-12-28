@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Button</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">사용자 액션을 트리거합니다. Button 과 Text Button · Icon Button · Toggle Icon.</p>
+        <div class="mt-8">
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Variants</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <button class="wds-btn wds-sm wds-blue">Solid</button>
+                    <button class="wds-btn wds-sm wds-blue wds-btn-outlined">Outlined</button>
+                    <button class="wds-btn wds-sm wds-blue wds-btn-text">Text</button>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Colors</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-btn wds-sm wds-blue">blue</button>
+                        <button class="wds-btn wds-sm wds-sky">sky</button>
+                        <button class="wds-btn wds-sm wds-cyan">cyan</button>
+                        <button class="wds-btn wds-sm wds-green">green</button>
+                        <button class="wds-btn wds-sm wds-lime">lime</button>
+                        <button class="wds-btn wds-sm wds-orange">orange</button>
+                        <button class="wds-btn wds-sm wds-vermilion">vermilion</button>
+                        <button class="wds-btn wds-sm wds-red">red</button>
+                        <button class="wds-btn wds-sm wds-pink">pink</button>
+                        <button class="wds-btn wds-sm wds-purple">purple</button>
+                        <button class="wds-btn wds-sm wds-violet">violet</button>
+                        <button class="wds-btn wds-sm wds-gray">gray</button>
+                    </div>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-btn wds-sm wds-blue wds-btn-outlined">blue</button>
+                        <button class="wds-btn wds-sm wds-sky wds-btn-outlined">sky</button>
+                        <button class="wds-btn wds-sm wds-cyan wds-btn-outlined">cyan</button>
+                        <button class="wds-btn wds-sm wds-green wds-btn-outlined">green</button>
+                        <button class="wds-btn wds-sm wds-lime wds-btn-outlined">lime</button>
+                        <button class="wds-btn wds-sm wds-orange wds-btn-outlined">orange</button>
+                        <button class="wds-btn wds-sm wds-vermilion wds-btn-outlined">vermilion</button>
+                        <button class="wds-btn wds-sm wds-red wds-btn-outlined">red</button>
+                        <button class="wds-btn wds-sm wds-pink wds-btn-outlined">pink</button>
+                        <button class="wds-btn wds-sm wds-purple wds-btn-outlined">purple</button>
+                        <button class="wds-btn wds-sm wds-violet wds-btn-outlined">violet</button>
+                        <button class="wds-btn wds-sm wds-gray wds-btn-outlined">gray</button>
+                    </div>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-btn wds-sm wds-blue wds-btn-text">blue</button>
+                        <button class="wds-btn wds-sm wds-sky wds-btn-text">sky</button>
+                        <button class="wds-btn wds-sm wds-cyan wds-btn-text">cyan</button>
+                        <button class="wds-btn wds-sm wds-green wds-btn-text">green</button>
+                        <button class="wds-btn wds-sm wds-lime wds-btn-text">lime</button>
+                        <button class="wds-btn wds-sm wds-orange wds-btn-text">orange</button>
+                        <button class="wds-btn wds-sm wds-vermilion wds-btn-text">vermilion</button>
+                        <button class="wds-btn wds-sm wds-red wds-btn-text">red</button>
+                        <button class="wds-btn wds-sm wds-pink wds-btn-text">pink</button>
+                        <button class="wds-btn wds-sm wds-purple wds-btn-text">purple</button>
+                        <button class="wds-btn wds-sm wds-violet wds-btn-text">violet</button>
+                        <button class="wds-btn wds-sm wds-gray wds-btn-text">gray</button>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Sizes</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <button class="wds-btn wds-lg wds-blue">Large</button>
+                    <button class="wds-btn wds-md wds-blue">Medium</button>
+                    <button class="wds-btn wds-sm wds-blue">Small</button>
+                    <button class="wds-btn wds-xs wds-blue">XSmall</button>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">States</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-btn wds-sm wds-blue" disabled>Disabled</button>
+                        <button class="wds-btn wds-sm wds-blue" disabled>
+                            <span class="wds-spinner"></span>
+                            Loading
+                        </button>
+                        <button class="wds-btn wds-sm wds-blue wds-btn-block">Block</button>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Text Button</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <button class="wds-text-btn wds-sm wds-blue">blue</button>
+                    <button class="wds-text-btn wds-sm wds-sky">sky</button>
+                    <button class="wds-text-btn wds-sm wds-cyan">cyan</button>
+                    <button class="wds-text-btn wds-sm wds-green">green</button>
+                    <button class="wds-text-btn wds-sm wds-lime">lime</button>
+                    <button class="wds-text-btn wds-sm wds-orange">orange</button>
+                    <button class="wds-text-btn wds-sm wds-vermilion">vermilion</button>
+                    <button class="wds-text-btn wds-sm wds-red">red</button>
+                    <button class="wds-text-btn wds-sm wds-pink">pink</button>
+                    <button class="wds-text-btn wds-sm wds-purple">purple</button>
+                    <button class="wds-text-btn wds-sm wds-violet">violet</button>
+                    <button class="wds-text-btn wds-sm wds-gray">gray</button>
+                    <button class="wds-text-btn wds-sm wds-blue" disabled>disabled</button>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Icon Button</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <button class="wds-icon-btn wds-sm wds-gray" aria-label="추가">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                    </button>
+                    <button class="wds-icon-btn wds-sm wds-gray wds-icon-btn-background" aria-label="추가">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                    </button>
+                    <button class="wds-icon-btn wds-sm wds-gray wds-icon-btn-outlined" aria-label="추가">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                    </button>
+                    <button class="wds-icon-btn wds-sm wds-gray wds-icon-btn-solid" aria-label="추가">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                    </button>
+                    <button class="wds-icon-btn wds-sm wds-gray" disabled aria-label="추가">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                    </button>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Icon Button Colors</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-icon-btn wds-sm wds-blue" aria-label="blue">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-sky" aria-label="sky">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-cyan" aria-label="cyan">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-green" aria-label="green">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-lime" aria-label="lime">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-orange" aria-label="orange">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-vermilion" aria-label="vermilion">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-red" aria-label="red">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-pink" aria-label="pink">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-purple" aria-label="purple">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-violet" aria-label="violet">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-gray" aria-label="gray">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                    </div>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-icon-btn wds-sm wds-blue wds-icon-btn-background" aria-label="blue">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-sky wds-icon-btn-background" aria-label="sky">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-cyan wds-icon-btn-background" aria-label="cyan">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-green wds-icon-btn-background" aria-label="green">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-lime wds-icon-btn-background" aria-label="lime">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-orange wds-icon-btn-background" aria-label="orange">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-vermilion wds-icon-btn-background" aria-label="vermilion">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-red wds-icon-btn-background" aria-label="red">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-pink wds-icon-btn-background" aria-label="pink">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-purple wds-icon-btn-background" aria-label="purple">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-violet wds-icon-btn-background" aria-label="violet">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-gray wds-icon-btn-background" aria-label="gray">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                    </div>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-icon-btn wds-sm wds-blue wds-icon-btn-outlined" aria-label="blue">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-sky wds-icon-btn-outlined" aria-label="sky">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-cyan wds-icon-btn-outlined" aria-label="cyan">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-green wds-icon-btn-outlined" aria-label="green">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-lime wds-icon-btn-outlined" aria-label="lime">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-orange wds-icon-btn-outlined" aria-label="orange">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-vermilion wds-icon-btn-outlined" aria-label="vermilion">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-red wds-icon-btn-outlined" aria-label="red">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-pink wds-icon-btn-outlined" aria-label="pink">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-purple wds-icon-btn-outlined" aria-label="purple">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-violet wds-icon-btn-outlined" aria-label="violet">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-gray wds-icon-btn-outlined" aria-label="gray">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                    </div>
+                    <div class="w-full flex flex-wrap items-center gap-3">
+                        <button class="wds-icon-btn wds-sm wds-blue wds-icon-btn-solid" aria-label="blue">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-sky wds-icon-btn-solid" aria-label="sky">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-cyan wds-icon-btn-solid" aria-label="cyan">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-green wds-icon-btn-solid" aria-label="green">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-lime wds-icon-btn-solid" aria-label="lime">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-orange wds-icon-btn-solid" aria-label="orange">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-vermilion wds-icon-btn-solid" aria-label="vermilion">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-red wds-icon-btn-solid" aria-label="red">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-pink wds-icon-btn-solid" aria-label="pink">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-purple wds-icon-btn-solid" aria-label="purple">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-violet wds-icon-btn-solid" aria-label="violet">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                        <button class="wds-icon-btn wds-sm wds-gray wds-icon-btn-solid" aria-label="gray">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Toggle Icon</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <button class="wds-toggle-icon wds-sm wds-blue" aria-label="좋아요" aria-pressed="false" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path></svg>
+                    </button>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Toggle Icon Colors</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <button class="wds-toggle-icon wds-sm wds-blue" aria-label="blue" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-sky" aria-label="sky" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-cyan" aria-label="cyan" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-green" aria-label="green" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-lime" aria-label="lime" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-orange" aria-label="orange" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-vermilion" aria-label="vermilion" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-red" aria-label="red" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-pink" aria-label="pink" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-purple" aria-label="purple" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-violet" aria-label="violet" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                    <button class="wds-toggle-icon wds-sm wds-gray" aria-label="gray" aria-pressed="true" data-wds-toggle>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path></svg>
+                    </button>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Classes</h2>
+            <div class="my-6 overflow-x-auto rounded-wds-10 border border-line-neutral-secondary">
+                <table class="w-full text-left typo-label2">
+                    <thead class="bg-bg-neutral-secondary text-fg-neutral-tertiary">
+                        <tr>
+                            <th class="px-4 py-2.5">Class</th>
+                            <th class="px-4 py-2.5">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-btn</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">버튼 (solid)</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-btn-outlined · wds-btn-text</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">스타일</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-btn-block</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">너비 100%</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">disabled</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">비활성 (속성)</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary"><span class="wds-spinner"> 자식</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">로딩</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-text-btn</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">텍스트 버튼</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-icon-btn</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">아이콘 버튼. aria-label 필수</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-icon-btn-background · -outlined · -solid</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">아이콘 버튼 스타일</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-toggle-icon + aria-pressed</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">토글 아이콘. data-wds-toggle 로 클릭 전환</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-lg · wds-md · wds-sm(기본) · wds-xs</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">크기</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-{색}</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">blue sky cyan green lime orange vermilion red pink purple violet gray</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Setup</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">HTML 페이지에서 컴포넌트를 쓰는 방법.</p>
+        <div class="mt-8">
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">1. 빌드</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc data-source>
+                <header class="flex items-center px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary"><span class="typo-label2 typo-medium text-fg-neutral-tertiary">shell</span></header>
+                <div class="relative bg-neutral-10 text-neutral-95">
+                    <button type="button" data-doc-copy class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer">Copy</button>
+                    <pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code>npm install
+npm run build    # dist/lib/ 에 bitbybit.css, bitbybit.js, fonts/</code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">2. 불러오기</h2>
+            <p class="typo-body2 text-fg-neutral-secondary">dist/lib/ 폴더를 통째로 복사해 연결합니다. JS 는 모달·토스트·탭·드롭다운·트리·표 정렬처럼 동작이 있는 컴포넌트에만 필요합니다.</p>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc data-source>
+                <header class="flex items-center px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary"><span class="typo-label2 typo-medium text-fg-neutral-tertiary">index.html</span></header>
+                <div class="relative bg-neutral-10 text-neutral-95">
+                    <button type="button" data-doc-copy class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer">Copy</button>
+                    <pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code>&lt;link rel="stylesheet" href="lib/bitbybit.css">
+&lt;script src="lib/bitbybit.js" defer>&lt;/script></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">3. 사용</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc data-source>
+                <header class="flex items-center px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary"><span class="typo-label2 typo-medium text-fg-neutral-tertiary">index.html</span></header>
+                <div class="relative bg-neutral-10 text-neutral-95">
+                    <button type="button" data-doc-copy class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer">Copy</button>
+                    <pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code>&lt;button class="wds-btn">확인&lt;/button>
+&lt;button class="wds-btn wds-btn-outlined wds-red wds-lg">삭제&lt;/button></code></pre>
+                </div>
+            </figure>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

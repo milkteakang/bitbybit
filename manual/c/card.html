@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card · Content Card · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Card</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">관련 정보를 묶는 컨테이너.</p>
+        <div class="mt-8">
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid gap-4 sm:grid-cols-2">
+                        <section class="wds-card">
+                            <h3 class="wds-card-title">카드 제목</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-blue">확인</button>
+                                <button class="wds-btn wds-sm wds-gray wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-card-elevated">
+                            <h3 class="wds-card-title">Elevated</h3>
+                            <div class="wds-card-body">그림자 카드</div>
+                        </section>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Header · Footer 조합</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid gap-4 sm:grid-cols-2">
+                        <section class="wds-card">
+                            <h3 class="wds-card-title">기본</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-blue">확인</button>
+                                <button class="wds-btn wds-sm wds-gray wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-card-divided">
+                            <h3 class="wds-card-title">구분선</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-blue">확인</button>
+                                <button class="wds-btn wds-sm wds-gray wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-card-filled">
+                            <h3 class="wds-card-title">배경색</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-blue">확인</button>
+                                <button class="wds-btn wds-sm wds-gray wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">구분선 + 배경색</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-blue">확인</button>
+                                <button class="wds-btn wds-sm wds-gray wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Content Card</h2>
+            <p class="typo-body2 text-fg-neutral-secondary">썸네일이 있는 콘텐츠용 카드입니다. 위 Card(컨테이너)와는 다른 컴포넌트입니다.</p>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="grid w-full gap-6 sm:grid-cols-2">
+                        <div class="w-60">
+                            <article class="wds-content-card">
+                                <div class="wds-content-card-media">
+                                    <div class="wds-thumbnail"></div>
+                                </div>
+                                <div class="wds-content-card-body">
+                                    <h4 class="wds-content-card-title">제목</h4>
+                                    <p class="wds-content-card-desc">부가 설명</p>
+                                    <div class="wds-content-card-extra">
+                                        <span class="wds-badge wds-sm wds-gray">태그</span>
+                                        <span class="wds-badge wds-sm wds-cyan">Accent</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="w-38">
+                            <article class="wds-content-card wds-mobile">
+                                <div class="wds-content-card-media">
+                                    <div class="wds-thumbnail"></div>
+                                </div>
+                                <div class="wds-content-card-body">
+                                    <h4 class="wds-content-card-title">모바일</h4>
+                                    <p class="wds-content-card-desc">부가 설명</p>
+                                </div>
+                            </article>
+                        </div>
+                        <article class="wds-content-card wds-content-card-list">
+                            <div class="wds-content-card-media">
+                                <div class="wds-thumbnail"></div>
+                            </div>
+                            <div class="wds-content-card-body">
+                                <h4 class="wds-content-card-title">리스트 카드</h4>
+                                <p class="wds-content-card-desc">부가 설명</p>
+                            </div>
+                            <div class="wds-content-card-side">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon" class="size-5 text-fg-neutral-tertiary"><path fill-rule="evenodd" d="M8.22 5.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L11.94 10 8.22 6.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg>
+                            </div>
+                        </article>
+                        <article class="wds-content-card wds-content-card-list wds-mobile">
+                            <div class="wds-content-card-media">
+                                <div class="wds-thumbnail"></div>
+                            </div>
+                            <div class="wds-content-card-body">
+                                <h4 class="wds-content-card-title">모바일 리스트</h4>
+                                <p class="wds-content-card-desc">부가 설명</p>
+                            </div>
+                        </article>
+                        <div class="w-60">
+                            <article class="wds-content-card" aria-busy="true">
+                                <div class="wds-content-card-media">
+                                    <span class="wds-skeleton wds-skeleton-rect rounded-wds-12 h-auto" role="status" aria-label="loading"></span>
+                                </div>
+                                <div class="wds-content-card-body">
+                                    <div class="wds-skeleton-text" role="status" aria-label="loading">
+                                        <div class="flex justify-start">
+                                            <span class="wds-skeleton" style="width: 75%;"></span>
+                                        </div>
+                                    </div>
+                                    <div class="wds-skeleton-text" role="status" aria-label="loading">
+                                        <div class="flex justify-start">
+                                            <span class="wds-skeleton" style="width: 50%;"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <article class="wds-content-card wds-content-card-list" aria-busy="true">
+                            <div class="wds-content-card-media">
+                                <span class="wds-skeleton wds-skeleton-rect rounded-wds-12 h-auto" role="status" aria-label="loading"></span>
+                            </div>
+                            <div class="wds-content-card-body">
+                                <div class="wds-skeleton-text" role="status" aria-label="loading">
+                                    <div class="flex justify-start">
+                                        <span class="wds-skeleton" style="width: 75%;"></span>
+                                    </div>
+                                </div>
+                                <div class="wds-skeleton-text" role="status" aria-label="loading">
+                                    <div class="flex justify-start">
+                                        <span class="wds-skeleton" style="width: 50%;"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Colors</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="w-full grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <section class="wds-card wds-blue wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">blue</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-blue">확인</button>
+                                <button class="wds-btn wds-sm wds-blue wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-sky wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">sky</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-sky">확인</button>
+                                <button class="wds-btn wds-sm wds-sky wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-cyan wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">cyan</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-cyan">확인</button>
+                                <button class="wds-btn wds-sm wds-cyan wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-green wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">green</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-green">확인</button>
+                                <button class="wds-btn wds-sm wds-green wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-lime wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">lime</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-lime">확인</button>
+                                <button class="wds-btn wds-sm wds-lime wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-orange wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">orange</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-orange">확인</button>
+                                <button class="wds-btn wds-sm wds-orange wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-vermilion wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">vermilion</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-vermilion">확인</button>
+                                <button class="wds-btn wds-sm wds-vermilion wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-red wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">red</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-red">확인</button>
+                                <button class="wds-btn wds-sm wds-red wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-pink wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">pink</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-pink">확인</button>
+                                <button class="wds-btn wds-sm wds-pink wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-purple wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">purple</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-purple">확인</button>
+                                <button class="wds-btn wds-sm wds-purple wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-violet wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">violet</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-violet">확인</button>
+                                <button class="wds-btn wds-sm wds-violet wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                        <section class="wds-card wds-gray wds-card-divided wds-card-filled">
+                            <h3 class="wds-card-title">gray</h3>
+                            <div class="wds-card-body">본문 내용입니다.</div>
+                            <footer class="wds-card-footer">
+                                <button class="wds-btn wds-sm wds-gray">확인</button>
+                                <button class="wds-btn wds-sm wds-gray wds-btn-text">취소</button>
+                            </footer>
+                        </section>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Classes</h2>
+            <div class="my-6 overflow-x-auto rounded-wds-10 border border-line-neutral-secondary">
+                <table class="w-full text-left typo-label2">
+                    <thead class="bg-bg-neutral-secondary text-fg-neutral-tertiary">
+                        <tr>
+                            <th class="px-4 py-2.5">Class</th>
+                            <th class="px-4 py-2.5">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-card > wds-card-title, wds-card-body, wds-card-footer</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">카드</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-card-elevated · -divided · -filled</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">그림자 · 구분선 · 배경색</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-content-card</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">콘텐츠 카드 (-media, -body, -title, -desc, -extra, -side)</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-content-card-list · wds-mobile</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">리스트형 · 모바일</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-{색}</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">blue sky cyan green lime orange vermilion red pink purple violet gray</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

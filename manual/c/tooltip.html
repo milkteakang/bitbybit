@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tooltip · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Tooltip</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">요소에 마우스를 올리거나 포커스하면 보조 설명을 띄웁니다.</p>
+        <div class="mt-8">
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Tooltip</h2>
+            <figure class="my-6 rounded-wds-14 border border-line-neutral-secondary overflow-hidden" data-doc>
+                <header class="flex items-center justify-between px-4 h-11 bg-bg-neutral-secondary border-b border-line-neutral-secondary">
+                    <span class="typo-label2 typo-medium text-fg-neutral-tertiary">Example</span>
+                    <div class="flex gap-1">
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="preview" aria-pressed="true">preview</button>
+                        <button class="px-2.5 h-7 rounded-[6px] typo-caption1 typo-bold cursor-pointer capitalize text-fg-neutral-tertiary aria-pressed:bg-surface-neutral-primary aria-pressed:text-fg-neutral-primary" data-tab="code" aria-pressed="false">code</button>
+                    </div>
+                </header>
+                <div class="p-6 flex flex-wrap items-center gap-3" data-preview>
+                    <div class="flex gap-6 py-8">
+                        <span class="wds-tooltip-wrap">
+                            <button class="wds-btn wds-sm wds-blue">top</button>
+                            <span role="tooltip" class="wds-tooltip">툴팁 top</span>
+                        </span>
+                        <span class="wds-tooltip-wrap">
+                            <button class="wds-btn wds-sm wds-blue">bottom</button>
+                            <span role="tooltip" class="wds-tooltip wds-tooltip-bottom">툴팁 bottom</span>
+                        </span>
+                        <span class="wds-tooltip-wrap">
+                            <button class="wds-btn wds-sm wds-blue">left</button>
+                            <span role="tooltip" class="wds-tooltip wds-tooltip-left">툴팁 left</span>
+                        </span>
+                        <span class="wds-tooltip-wrap">
+                            <button class="wds-btn wds-sm wds-blue">right</button>
+                            <span role="tooltip" class="wds-tooltip wds-tooltip-right">툴팁 right</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="relative bg-neutral-10 text-neutral-95" data-code hidden>
+                    <button class="absolute top-2 right-2 px-2 h-7 rounded-[6px] typo-caption1 bg-white/10 hover:bg-white/20 text-white cursor-pointer" data-doc-copy>Copy</button>
+<pre class="p-4 overflow-x-auto typo-caption1 font-mono leading-6"><code></code></pre>
+                </div>
+            </figure>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Classes</h2>
+            <div class="my-6 overflow-x-auto rounded-wds-10 border border-line-neutral-secondary">
+                <table class="w-full text-left typo-label2">
+                    <thead class="bg-bg-neutral-secondary text-fg-neutral-tertiary">
+                        <tr>
+                            <th class="px-4 py-2.5">Class</th>
+                            <th class="px-4 py-2.5">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-tooltip-wrap > 대상 + span.wds-tooltip[role=tooltip]</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">hover · focus 시 표시</td>
+                        </tr>
+                        <tr class="border-t border-line-neutral-secondary align-top">
+                            <td class="px-4 py-2.5 font-mono text-fg-brand-primary">wds-tooltip-bottom · -left · -right</td>
+                            <td class="px-4 py-2.5 text-fg-neutral-secondary">위치 (기본 top)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

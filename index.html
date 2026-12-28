@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+    <script type="module" src="/src/site/sample.js"></script>
+</head>
+<body data-layout="compact">
+    <!-- layout:start -->
+    <div class="flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+            <h1 class="typo-heading2 typo-bold">재고관리</h1>
+            <div class="flex gap-2">
+                <button class="wds-btn wds-btn-outlined wds-gray">엑셀 다운로드</button>
+                <button class="wds-btn">입고 등록</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 md:grid-cols-4" id="summary"></div>
+
+        <div role="tablist" class="wds-tabs">
+            <button role="tab" class="wds-tab" aria-selected="true" id="tab-stock">재고현황</button>
+            <button role="tab" class="wds-tab" aria-selected="false">입출고내역 124</button>
+            <button role="tab" class="wds-tab" aria-selected="false">발주관리 12</button>
+        </div>
+
+        <form class="flex flex-wrap items-end gap-3" id="search">
+            <div class="w-44"><select class="wds-input" name="warehouse"></select></div>
+            <div class="w-40"><select class="wds-input" name="category"></select></div>
+            <div class="w-64"><input class="wds-input" name="keyword" placeholder="품목코드 · 품목명 검색"></div>
+            <div class="h-8 flex items-center"><label class="wds-check"><input type="checkbox" class="wds-checkbox" name="onlyShort">부족·품절만</label></div>
+            <button class="wds-btn">검색</button>
+        </form>
+
+        <div class="wds-table-wrap wds-table-scroll wds-table-round-medium whitespace-nowrap" style="max-height: 420px">
+            <table class="wds-table wds-table-hover">
+                <thead>
+                    <tr>
+                        <th style="width: 40px"><label class="wds-check"><input type="checkbox" class="wds-checkbox" id="check-all" aria-label="전체 선택"></label></th>
+                        <th data-wds-sort>품목코드</th>
+                        <th>상태</th>
+                        <th data-wds-sort>품목명</th>
+                        <th data-wds-sort>창고</th>
+                        <th data-wds-sort class="text-right">현재고</th>
+                        <th data-wds-sort class="text-right">안전재고</th>
+                        <th data-wds-sort class="text-right">단가</th>
+                    </tr>
+                </thead>
+                <tbody id="items"></tbody>
+            </table>
+        </div>
+
+        <div class="flex items-center justify-between">
+            <span class="typo-label1 text-fg-neutral-secondary" id="total"></span>
+            <nav class="wds-pagination" aria-label="pagination">
+                <button class="wds-page" disabled aria-label="prev"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M11.78 5.22a.75.75 0 0 1 0 1.06L8.06 10l3.72 3.72a.75.75 0 1 1-1.06 1.06l-4.25-4.25a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd"></path></svg></button>
+                <button class="wds-page" aria-current="true">1</button>
+                <button class="wds-page">2</button>
+                <button class="wds-page">3</button>
+                <button class="wds-page">4</button>
+                <button class="wds-page">5</button>
+                <button class="wds-page" aria-label="next"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon"><path fill-rule="evenodd" d="M8.22 5.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L11.94 10 8.22 6.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"></path></svg></button>
+            </nav>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-2">
+            <section class="flex h-96 flex-col rounded-ctl-md border border-line-neutral-secondary">
+                <h2 class="border-b border-line-neutral-secondary px-4 py-3 typo-label1 typo-bold" id="claim-count"></h2>
+                <div class="flex-1 overflow-y-auto" id="claims"></div>
+            </section>
+            <section class="flex h-96 flex-col rounded-ctl-md border border-line-neutral-secondary">
+                <h2 class="truncate border-b border-line-neutral-secondary px-4 py-3 typo-label1 typo-bold" id="claim-title"></h2>
+                <div class="flex flex-1 flex-col gap-2 overflow-y-auto px-4 py-3" role="log" id="log"></div>
+                <form class="flex gap-2 border-t border-line-neutral-secondary p-3" id="chat">
+                    <input class="wds-input flex-1" name="text" placeholder="메시지 입력" autocomplete="off">
+                    <button class="wds-btn" disabled>전송</button>
+                </form>
+            </section>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-2">
+            <section class="flex h-96 flex-col rounded-ctl-md border border-line-neutral-secondary">
+                <header class="flex items-center gap-2 border-b border-line-neutral-secondary px-4 py-2">
+                    <h2 class="mr-auto typo-label1 typo-bold">부서관리</h2>
+                    <button class="wds-btn wds-xs wds-btn-outlined wds-gray" id="dept-edit">수정</button>
+                    <!-- 소속 직원이 있는 부서는 삭제하지 않는다 -->
+                    <button class="wds-btn wds-xs wds-btn-outlined wds-red" id="dept-remove">삭제</button>
+                    <button class="wds-btn wds-xs" id="dept-add">부서 등록</button>
+                </header>
+                <div class="flex-1 overflow-y-auto" id="depts"></div>
+            </section>
+            <section class="flex h-96 min-w-0 flex-col rounded-ctl-md border border-line-neutral-secondary">
+                <header class="flex items-center gap-2 border-b border-line-neutral-secondary px-4 py-2">
+                    <h2 class="mr-auto truncate typo-label1 typo-bold" id="staff-title"></h2>
+                    <button class="wds-btn wds-xs" id="emp-add">직원 등록</button>
+                </header>
+                <div class="flex-1 overflow-auto p-3">
+                    <div class="wds-table-wrap whitespace-nowrap">
+                        <table class="wds-table wds-table-hover">
+                            <thead><tr><th data-wds-sort>이름</th><th>직급</th><th>연락처</th><th></th></tr></thead>
+                            <tbody id="staff"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <dialog class="wds-modal" id="company" style="max-width: min(42rem, calc(100% - 2rem))">
+            <h3 class="wds-modal-title">회사정보수정</h3>
+            <form class="flex flex-col gap-4 wds-modal-body" novalidate>
+                <div class="grid grid-cols-1 gap-3 md:grid-cols-2">
+                    <label class="wds-field"><span class="wds-label">회사명 *</span><input class="wds-input" name="name"><span class="wds-helper wds-helper-error"></span></label>
+                    <label class="wds-field"><span class="wds-label">사업자등록번호 *</span><input class="wds-input" name="bizNo"><span class="wds-helper wds-helper-error"></span></label>
+                    <label class="wds-field"><span class="wds-label">대표자명 *</span><input class="wds-input" name="ceo"><span class="wds-helper wds-helper-error"></span></label>
+                    <label class="wds-field"><span class="wds-label">대표전화</span><input class="wds-input" name="tel"></label>
+                    <label class="wds-field"><span class="wds-label">업태</span><input class="wds-input" name="bizType"></label>
+                    <label class="wds-field"><span class="wds-label">종목</span><input class="wds-input" name="bizItem"></label>
+                    <label class="wds-field md:col-span-2"><span class="wds-label">이메일</span><input class="wds-input" name="email"></label>
+                    <label class="wds-field md:col-span-2"><span class="wds-label">주소</span><input class="wds-input" name="address"></label>
+                    <label class="wds-field md:col-span-2"><span class="wds-label">비고</span><textarea class="wds-textarea" name="memo" rows="3"></textarea></label>
+                </div>
+                <div class="flex items-center justify-end gap-2">
+                    <button type="button" class="wds-btn wds-btn-outlined wds-gray" data-wds-close>취소</button>
+                    <button class="wds-btn">저장</button>
+                </div>
+            </form>
+        </dialog>
+
+        <dialog class="wds-modal" id="dept-modal">
+            <h3 class="wds-modal-title"></h3>
+            <form class="flex flex-col gap-4 wds-modal-body">
+                <label class="wds-field"><span class="wds-label">부서명 *</span><input class="wds-input" name="name"></label>
+                <div class="flex justify-end gap-2">
+                    <button type="button" class="wds-btn wds-btn-outlined wds-gray" data-wds-close>취소</button>
+                    <button class="wds-btn">저장</button>
+                </div>
+            </form>
+        </dialog>
+
+        <dialog class="wds-modal" id="emp-modal">
+            <h3 class="wds-modal-title"></h3>
+            <form class="flex flex-col gap-3 wds-modal-body">
+                <select class="wds-input" name="deptId"></select>
+                <label class="wds-field"><span class="wds-label">이름 *</span><input class="wds-input" name="name"></label>
+                <label class="wds-field"><span class="wds-label">직급</span><input class="wds-input" name="position"></label>
+                <label class="wds-field"><span class="wds-label">연락처</span><input class="wds-input" name="tel"></label>
+                <div class="mt-1 flex justify-end gap-2">
+                    <button type="button" class="wds-btn wds-btn-outlined wds-gray" data-wds-close>취소</button>
+                    <button class="wds-btn">저장</button>
+                </div>
+            </form>
+        </dialog>
+    </div>
+    <!-- layout:end -->
+</body>
+</html>

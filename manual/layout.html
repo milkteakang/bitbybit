@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko" class="wds-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spacing · Radius · Shadow · bitbybit</title>
+    <script type="module" src="/src/site/site.js"></script>
+</head>
+<body data-layout="default">
+    <!-- layout:start -->
+    <article class="max-w-4xl">
+        <h1 class="typo-title1 typo-bold">Spacing · Radius · Shadow</h1>
+        <p class="mt-2 typo-body1-reading text-fg-neutral-tertiary">간격은 Tailwind 기본 4px 스케일(p-1=4px), 라운드·그림자는 Montage 토큰.</p>
+        <div class="mt-8">
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Radius — rounded-wds-{n}</h2>
+            <div class="mt-4 flex flex-wrap gap-4">
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 0px;"></div>
+                    <code class="typo-caption2 font-mono">0</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 4px;"></div>
+                    <code class="typo-caption2 font-mono">4</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 8px;"></div>
+                    <code class="typo-caption2 font-mono">8</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 10px;"></div>
+                    <code class="typo-caption2 font-mono">10</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 12px;"></div>
+                    <code class="typo-caption2 font-mono">12</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 14px;"></div>
+                    <code class="typo-caption2 font-mono">14</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 16px;"></div>
+                    <code class="typo-caption2 font-mono">16</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 20px;"></div>
+                    <code class="typo-caption2 font-mono">20</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 24px;"></div>
+                    <code class="typo-caption2 font-mono">24</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 28px;"></div>
+                    <code class="typo-caption2 font-mono">28</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 32px;"></div>
+                    <code class="typo-caption2 font-mono">32</code>
+                </div>
+                <div class="text-center">
+                    <div class="size-16 bg-surface-brand-subtle border border-line-brand-primary" style="border-radius: 9999px;"></div>
+                    <code class="typo-caption2 font-mono">full</code>
+                </div>
+            </div>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Shadow — shadow-wds-{size}</h2>
+            <div class="mt-4 flex flex-wrap gap-6 p-6 rounded-wds-14 bg-bg-neutral-secondary">
+                <div class="size-24 rounded-wds-10 bg-bg-neutral-primary grid place-items-center typo-caption1 font-mono shadow-wds-xsmall">xsmall</div>
+                <div class="size-24 rounded-wds-10 bg-bg-neutral-primary grid place-items-center typo-caption1 font-mono shadow-wds-small">small</div>
+                <div class="size-24 rounded-wds-10 bg-bg-neutral-primary grid place-items-center typo-caption1 font-mono shadow-wds-medium">medium</div>
+                <div class="size-24 rounded-wds-10 bg-bg-neutral-primary grid place-items-center typo-caption1 font-mono shadow-wds-large">large</div>
+                <div class="size-24 rounded-wds-10 bg-bg-neutral-primary grid place-items-center typo-caption1 font-mono shadow-wds-xlarge">xlarge</div>
+            </div>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Spacing</h2>
+            <div class="mt-4 space-y-1.5">
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">0</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 0px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">2</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 2px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">4</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 4px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">6</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 6px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">8</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 8px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">10</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 10px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">12</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 12px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">14</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 14px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">16</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 16px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">20</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 20px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">24</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 24px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">32</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 32px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">40</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 40px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">48</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 48px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">56</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 56px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">64</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 64px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">72</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 72px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">80</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 80px;"></div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <code class="w-12 typo-caption2 font-mono">0.5</code>
+                    <div class="h-3 rounded-[2px] bg-fg-brand-primary" style="width: 0.5px;"></div>
+                </div>
+            </div>
+            <h2 class="typo-heading1 typo-bold mt-12 mb-1 pb-2 border-b border-line-neutral-secondary">Breakpoints</h2>
+            <p class="mt-3 typo-body2 text-fg-neutral-secondary">
+                <code class="font-mono">xl:1600px</code>
+                <code class="font-mono">lg:1200px</code>
+                <code class="font-mono">md:992px</code>
+                <code class="font-mono">sm:768px</code>
+                <code class="font-mono">xs:0px</code>
+            </p>
+        </div>
+    </article>
+    <!-- layout:end -->
+</body>
+</html>

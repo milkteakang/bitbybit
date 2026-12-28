@@ -1,0 +1,109 @@
+/* 사이트와 라이브러리 빌드가 함께 쓰는 테마·기본 스타일 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@theme {
+    --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    /* 컨트롤 크기별 radius: rounded-ctl-lg|md|sm */
+    --radius-ctl-lg: 10px;
+    --radius-ctl-md: 8px;
+    --radius-ctl-sm: 6px;
+    --breakpoint-xs: 0px;
+    --breakpoint-sm: 768px;
+    --breakpoint-md: 992px;
+    --breakpoint-lg: 1200px;
+    --breakpoint-xl: 1600px;
+}
+
+@layer base {
+    html { font-size: 14px; font-family: var(--font-sans); color: var(--wds-fg-neutral-primary); background: var(--wds-bg-neutral-primary); -webkit-font-smoothing: antialiased; }
+    body { @apply typo-body1; }
+    :focus-visible { outline: 2px solid var(--wds-fg-brand-primary); outline-offset: 2px; }
+}
+
+/* Figma Scroll Bar: thumb 7px, 3px padding */
+.wds-scroll { scrollbar-width: thin; scrollbar-color: var(--wds-fg-neutral-quaternary) transparent; }
+.wds-scroll::-webkit-scrollbar { width: 13px; height: 13px; }
+.wds-scroll::-webkit-scrollbar-thumb { background: var(--wds-fg-neutral-quaternary); border-radius: 9999px; border: 3px solid transparent; background-clip: content-box; }
+
+/* 12칸 그리드 열 너비 (WTable columns[].col / sm / md / lg / xl). 작은 화면 값이 큰 화면으로 이어진다 (Bootstrap col-*, col-md-* 와 같은 규칙) */
+.wds-col { width: var(--c-xs, auto); }
+@media (min-width: 768px) { .wds-col { width: var(--c-sm, var(--c-xs, auto)); } }
+@media (min-width: 992px) { .wds-col { width: var(--c-md, var(--c-sm, var(--c-xs, auto))); } }
+@media (min-width: 1200px) { .wds-col { width: var(--c-lg, var(--c-md, var(--c-sm, var(--c-xs, auto)))); } }
+@media (min-width: 1600px) { .wds-col { width: var(--c-xl, var(--c-lg, var(--c-md, var(--c-sm, var(--c-xs, auto))))); } }
+
+/* 마크업용 12칸 열 너비 (th, td 에 사용): col-N / col-auto / col-sm|md|lg|xl-N. 표는 table-fixed(WTable fixed prop) 와 함께 쓴다 */
+.col-auto { width: auto; }
+.col-1 { width: 8.33333%; }
+.col-2 { width: 16.6667%; }
+.col-3 { width: 25%; }
+.col-4 { width: 33.3333%; }
+.col-5 { width: 41.6667%; }
+.col-6 { width: 50%; }
+.col-7 { width: 58.3333%; }
+.col-8 { width: 66.6667%; }
+.col-9 { width: 75%; }
+.col-10 { width: 83.3333%; }
+.col-11 { width: 91.6667%; }
+.col-12 { width: 100%; }
+@media (min-width: 768px) {
+    .col-sm-auto { width: auto; }
+    .col-sm-1 { width: 8.33333%; }
+    .col-sm-2 { width: 16.6667%; }
+    .col-sm-3 { width: 25%; }
+    .col-sm-4 { width: 33.3333%; }
+    .col-sm-5 { width: 41.6667%; }
+    .col-sm-6 { width: 50%; }
+    .col-sm-7 { width: 58.3333%; }
+    .col-sm-8 { width: 66.6667%; }
+    .col-sm-9 { width: 75%; }
+    .col-sm-10 { width: 83.3333%; }
+    .col-sm-11 { width: 91.6667%; }
+    .col-sm-12 { width: 100%; }
+}
+@media (min-width: 992px) {
+    .col-md-auto { width: auto; }
+    .col-md-1 { width: 8.33333%; }
+    .col-md-2 { width: 16.6667%; }
+    .col-md-3 { width: 25%; }
+    .col-md-4 { width: 33.3333%; }
+    .col-md-5 { width: 41.6667%; }
+    .col-md-6 { width: 50%; }
+    .col-md-7 { width: 58.3333%; }
+    .col-md-8 { width: 66.6667%; }
+    .col-md-9 { width: 75%; }
+    .col-md-10 { width: 83.3333%; }
+    .col-md-11 { width: 91.6667%; }
+    .col-md-12 { width: 100%; }
+}
+@media (min-width: 1200px) {
+    .col-lg-auto { width: auto; }
+    .col-lg-1 { width: 8.33333%; }
+    .col-lg-2 { width: 16.6667%; }
+    .col-lg-3 { width: 25%; }
+    .col-lg-4 { width: 33.3333%; }
+    .col-lg-5 { width: 41.6667%; }
+    .col-lg-6 { width: 50%; }
+    .col-lg-7 { width: 58.3333%; }
+    .col-lg-8 { width: 66.6667%; }
+    .col-lg-9 { width: 75%; }
+    .col-lg-10 { width: 83.3333%; }
+    .col-lg-11 { width: 91.6667%; }
+    .col-lg-12 { width: 100%; }
+}
+@media (min-width: 1600px) {
+    .col-xl-auto { width: auto; }
+    .col-xl-1 { width: 8.33333%; }
+    .col-xl-2 { width: 16.6667%; }
+    .col-xl-3 { width: 25%; }
+    .col-xl-4 { width: 33.3333%; }
+    .col-xl-5 { width: 41.6667%; }
+    .col-xl-6 { width: 50%; }
+    .col-xl-7 { width: 58.3333%; }
+    .col-xl-8 { width: 66.6667%; }
+    .col-xl-9 { width: 75%; }
+    .col-xl-10 { width: 83.3333%; }
+    .col-xl-11 { width: 91.6667%; }
+    .col-xl-12 { width: 100%; }
+}

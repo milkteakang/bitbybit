@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0"
+    , "configurations": [
+        {
+            "name": "Dev server (npm run dev)"
+            , "type": "node-terminal"
+            , "request": "launch"
+            , "command": "npm run dev"
+            , "cwd": "${workspaceFolder}"
+        }
+        , {
+            "name": "Chrome (localhost:5432)"
+            , "type": "chrome"
+            , "request": "launch"
+            , "url": "http://localhost:5432"
+            , "webRoot": "${workspaceFolder}"
+        }
+    ]
+    , "compounds": [
+        {
+            "name": "Dev + Chrome"
+            , "configurations": ["Dev server (npm run dev)", "Chrome (localhost:5432)"]
+            , "stopAll": true
+        }
+    ]
+}

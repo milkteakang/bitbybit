@@ -1,0 +1,3 @@
+@import "../styles/main.css";
+/* 토글 아이콘 예제: 눌리면 채운다 */
+[data-preview] .wds-toggle-icon[aria-pressed="true"] svg { fill: currentColor; }

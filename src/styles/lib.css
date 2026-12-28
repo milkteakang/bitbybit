@@ -1,0 +1,8 @@
+/* dist/lib/bitbybit.css 진입점. 컴포넌트 클래스 + 문서 예제가 쓰는 Tailwind 유틸리티(Code 탭을 복사해도 그대로 보이게) */
+@import "pretendard/dist/web/variable/pretendardvariable.css";
+@import "tailwindcss" source(none);
+@import "./tokens.css";
+@import "./base.css";
+@import "./colors.css";
+@import "./components.css";
+@source "../../manual/c";
