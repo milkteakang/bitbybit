@@ -18,7 +18,7 @@ export const PAGES = NAV.flatMap(([, items]) => items.map(([file]) => file))
 const logo = 'bit<span class="text-fg-brand-primary">by</span>bit'
 
 function parts(current, root, compact) {
-    const header = `<header class="sticky top-0 z-40 h-10 flex items-center gap-3 px-4 border-b border-line-neutral-secondary bg-bg-neutral-primary/90 backdrop-blur">
+    const header = `<header class="sticky top-0 z-40 shadow-wds-small h-10 flex items-center gap-3 px-4 border-b border-line-neutral-secondary bg-bg-neutral-primary/90 backdrop-blur">
         <button type="button" data-menu class="size-7 grid place-items-center rounded-[6px] hover:bg-surface-neutral-tertiary cursor-pointer" aria-label="menu"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg></button>
         <a href="${root}index.html" class="typo-heading3 typo-bold">${logo}</a>
         <div class="ml-auto wds-segmented" role="radiogroup">
@@ -30,8 +30,16 @@ function parts(current, root, compact) {
         `<a class="wds-nav-item" href="${root}${file}"${file === current ? ' aria-current="page"' : ''}>${name}</a>`).join('')}</div>`).join('')
     const pos = compact
         ? 'fixed top-10 bottom-0 left-0 z-30 border-r border-line-neutral-secondary'
-        : 'md:sticky md:top-10 md:h-[calc(100vh-2.5rem)] max-md:fixed max-md:inset-y-10 max-md:z-30 max-md:border-r max-md:border-line-neutral-secondary'
-    const sidebar = `<aside data-sidebar hidden class="wds-scroll w-64 shrink-0 p-4 overflow-y-auto bg-bg-neutral-primary ${pos}"><nav class="wds-nav">${groups}</nav></aside>`
+        : 'border-r border-line-neutral-secondary md:sticky md:top-10 md:h-[calc(100vh-2.5rem)] max-md:fixed max-md:inset-y-10 z-30'
+    // 계정정보는 예시 값이다. 메뉴만 스크롤되고 계정정보는 하단에 고정된다
+    const account = `<div class="wds-list-cell shrink-0 px-4 border-t border-line-neutral-secondary">
+        <span class="wds-avatar" aria-hidden="true">홍</span>
+        <div class="wds-list-cell-body wds-list-cell-ellipsis">
+            <p class="wds-list-cell-title truncate">홍길동</p>
+            <p class="wds-list-cell-desc truncate">user@example.com</p>
+        </div>
+    </div>`
+    const sidebar = `<aside data-sidebar hidden class="flex flex-col w-64 shrink-0 shadow-wds-small bg-bg-neutral-primary ${pos}"><nav class="wds-nav wds-scroll flex-1 min-h-0 p-4 overflow-y-auto">${groups}</nav>${account}</aside>`
     return { header, sidebar }
 }
 
